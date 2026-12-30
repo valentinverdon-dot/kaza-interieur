@@ -4,7 +4,8 @@ import Script from "next/script";
 
 const AD_ID="AW-18494243436";
 const ADS_CONVERSION="AW-18494243436/F9ULCNPk-5AdEOyE3_JE";
-const GA_ID=process.env.NEXT_PUBLIC_GA4_ID;
+// GA4 measurement IDs are public identifiers, not credentials.
+const GA_ID=process.env.NEXT_PUBLIC_GA4_ID || "G-22LH7TXYBQ";
 const KEY="kaza-tracking-consent";
 type Choice="yes"|"no";
 function consentedGtag(){

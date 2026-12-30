@@ -20,8 +20,8 @@ export default function OpenGraphImage() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          background: "#f4f1ec",
-          color: "#1a2e4a",
+          background: "#ffffff",
+          color: "#262626",
           padding: "72px 82px",
         }}
       >
@@ -34,7 +34,7 @@ export default function OpenGraphImage() {
             letterSpacing: "0.04em",
           }}
         >
-          KAZA INTÉRIEUR
+          kaza. intérieur
         </div>
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div
@@ -53,7 +53,7 @@ export default function OpenGraphImage() {
               display: "flex",
               marginTop: 32,
               fontSize: 30,
-              color: "#e25a3b",
+              color: "#a94722",
               fontWeight: 650,
             }}
           >

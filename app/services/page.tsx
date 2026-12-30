@@ -1,142 +1,22 @@
-import Image from "next/image";
-import Link from "next/link";
-import FadeIn from "@/components/FadeIn";
+import RefonteShell from "@/components/RefonteShell";
 import { createPageMetadata } from "@/lib/metadata";
-
-export const metadata = createPageMetadata({
-  title: "Services de rénovation et d’aménagement intérieur au Pays basque",
-  description:
-    "Découvrez les prestations de Kaza Intérieur pour vos projets de rénovation et d’aménagement à Anglet, Biarritz, Bayonne et sur la Côte basque.",
-  path: "/services",
-});
-
-const services = [
-  {
-    title: "Rénovation intérieure",
-    slug: "renovation",
-    description:
-      "Transformation d’un appartement ou d’une maison, réorganisation des espaces, cloisons, sols, agencement et finitions : Kaza Intérieur vous accompagne pour organiser et réaliser votre projet de rénovation.",
-    href: "/services/renovation-interieure",
-    linkLabel: "Découvrir la rénovation intérieure",
-    image: {
-      src: "/services/service-renovation.webp",
-      alt: "Chantier de rénovation intérieure avec pose de cloison",
-    },
-  },
-  {
-    title: "Aménagement intérieur",
-    slug: "amenagement",
-    description:
-      "Dressings, placards, rangements, habillages et solutions d’aménagement : nous optimisons votre intérieur pour créer des espaces fonctionnels, cohérents et adaptés à vos usages.",
-    href: "/services/amenagement-interieur",
-    linkLabel: "Découvrir l’aménagement intérieur",
-    image: {
-      src: "/services/service-amenagement.webp",
-      alt: "Aménagement intérieur sur mesure par Kaza : dressings, placards, cloisons",
-    },
-  },
-  {
-    title: "Parquet & sols",
-    slug: "parquet",
-    description:
-      "Pose de parquet massif ou contrecollé, sol stratifié et autres revêtements adaptés au projet, avec contrôle du support, préparation lorsque nécessaire, plinthes et finitions.",
-    href: "/services/pose-parquet",
-    linkLabel: "Découvrir parquet & sols",
-    image: {
-      src: "/services/service-parquet.webp",
-      alt: "Pose de parquet contrecollé par Kaza sur la Côte Basque",
-    },
-  },
-  {
-    title: "Cuisine",
-    slug: "cuisine",
-    description:
-      "Installation de cuisine, plans de travail, équipements et finitions : nous intégrons la cuisine dans votre projet d’aménagement ou de rénovation avec une attention particulière portée à la qualité de pose.",
-    href: "/services/pose-cuisine",
-    linkLabel: "Découvrir la pose de cuisine",
-    image: {
-      src: "/services/service-cuisine.webp",
-      alt: "Pose et aménagement de cuisine sur mesure par Kaza",
-    },
-  },
-];
-
-export default function ServicesPage() {
-  return (
-    <div className="bg-white">
-      <section className="container-site section-pad py-16 lg:py-24">
-        <FadeIn>
-          <p className="text-sm font-semibold tracking-widest text-accent uppercase">
-            PRESTATIONS
-          </p>
-          <h1 className="heading-h1 mt-3">
-            Nos prestations de rénovation et d’aménagement intérieur
-          </h1>
-          <p className="body-text mt-6 max-w-2xl text-gray-600">
-            Kaza Intérieur vous accompagne dans vos projets de rénovation et de
-            transformation à Anglet, Biarritz, Bayonne et sur la Côte basque.
-            Découvrez nos principaux domaines d’intervention.
-          </p>
-        </FadeIn>
-
-        <div className="mt-16 space-y-16">
-          {services.map((service, i) => (
-            <FadeIn
-              key={service.slug}
-              delay={i * 80}
-              as="article"
-              id={service.slug}
-              className={`grid items-center gap-10 lg:grid-cols-2 lg:gap-16 ${
-                i % 2 === 1 ? "lg:[&>*:first-child]:order-2" : ""
-              }`}
-            >
-              <div className="relative aspect-[3/2] w-full overflow-hidden rounded-lg">
-                <Image
-                  src={service.image.src}
-                  alt={service.image.alt}
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 50vw"
-                  className="object-cover"
-                />
-              </div>
-              <div>
-                <h2 className="text-2xl font-bold text-primary">
-                  {service.title}
-                </h2>
-                <p className="body-text mt-4 text-gray-600">
-                  {service.description}
-                </p>
-                <div className="mt-6 flex flex-wrap gap-4">
-                  <Link
-                    href={service.href}
-                    className="btn-outline inline-block px-6 py-3 text-sm font-bold tracking-wider"
-                  >
-                    {service.linkLabel}
-                  </Link>
-                  <Link
-                    href="/contact"
-                    className="btn-cta inline-block bg-accent px-6 py-3 text-sm font-bold tracking-wider text-white"
-                  >
-                    Demander un devis
-                  </Link>
-                </div>
-              </div>
-            </FadeIn>
-          ))}
-        </div>
-
-        <FadeIn className="mt-16 text-center">
-          <p className="body-text text-gray-600">
-            Quelques projets déjà réalisés sur la Côte basque.
-          </p>
-          <Link
-            href="/realisations"
-            className="btn-outline mt-6 inline-block px-6 py-3 text-sm font-bold tracking-wider"
-          >
-            Découvrir nos réalisations
-          </Link>
-        </FadeIn>
-      </section>
-    </div>
-  );
-}
+import Image from "next/image";
+export const metadata = createPageMetadata({title: "Nos expertises en rénovation et aménagement", description: "Découvrez les expertises de Kaza Intérieur : rénovation, cuisines, agencement sur mesure, parquets et revêtements de sol.", path: "/services", });
+export default function Page(){return <RefonteShell className={"metier-page expertises-page"}><script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.kaza-interieur.fr/"}, {"@type": "ListItem", "position": 2, "name": "Expertises", "item": "https://www.kaza-interieur.fr/services"}]}).replace(/</g,"\\u003c")}} /><div className={"wrap"}><nav className={"crumbs"} aria-label={"Fil d’Ariane"}><a href={"/"}>Accueil</a><span aria-hidden={"true"}>/</span><span aria-current={"page"}>Expertises</span></nav></div>
+<section className={"wrap expertise-intro"}>
+<div className={"metier-copy"}><p className={"location"}><span></span> Anglet · Côte basque</p><h1>Nos expertises en rénovation et aménagement intérieur</h1></div>
+<p>Rénover un logement, concevoir une cuisine ou repenser vos espaces : Kaza Intérieur vous accompagne à Anglet, Biarritz, Bayonne et sur la Côte basque, selon vos besoins et votre budget.</p>
+</section>
+<section className={"wrap expertise-showcase"} aria-label={"Les expertises de Kaza Intérieur"}>
+<article className={"expertise-primary"}>
+<figure><Image src={"/kaza-refonte/salon.jpg"} alt={"Salon et cuisine ouverte, aux tons chaleureux et rangements en bois"} width={1400} height={933} fetchPriority={"high"} sizes="(max-width: 760px) 100vw, 55vw" /><figcaption>Photo d’inspiration · <a href={"https://unsplash.com/photos/spacious-living-room-and-kitchen-with-wooden-built-in-shelves-p_9w69xML7o"} target={"_blank"} rel={"noopener"}>Clay Banks / Unsplash</a></figcaption></figure>
+<div className={"expertise-primary-copy"}><h2>Rénovation intérieure</h2><p>Transformez votre maison ou votre appartement, d’une pièce à l’ensemble du logement. Nous associons nos savoir-faire à un réseau d’artisans spécialisés pour vous accompagner dans vos travaux.</p><a className={"button"} href={"/services/renovation-interieure"}>Découvrir la rénovation</a></div>
+</article>
+<div className={"expertise-specialties"}>
+<article><figure><Image src={"/kaza-refonte/cuisine.jpg"} alt={"Cuisine contemporaine aux façades en bois et plan de travail clair"} width={1400} height={933} loading={"lazy"} sizes="(max-width: 760px) 100vw, 55vw" /><figcaption>Photo d’inspiration · <a href={"https://unsplash.com/photos/modern-kitchen-with-walnut-cabinets-6nKmXEreRqI"} target={"_blank"} rel={"noopener"}>Antoine Pouligny / Unsplash</a></figcaption></figure><h2>Conception de cuisines</h2><p>De la conception à l’installation, une cuisine personnalisée, fonctionnelle et adaptée à votre budget.</p><a className={"expertise-link"} href={"/services/cuisines"}>Découvrir nos cuisines</a></article>
+<article><figure><Image src={"/kaza-refonte/agencement.jpg"} alt={"Dressing aménagé avec penderies, étagères et rangements intégrés en bois"} width={1400} height={2100} loading={"lazy"} sizes="(max-width: 760px) 100vw, 55vw" /><figcaption>Photo d’inspiration · <a href={"https://unsplash.com/photos/walk-in-closet-with-wooden-shelves-eS5kmDAIhbw"} target={"_blank"} rel={"noopener"}>PAINTIT / Unsplash</a></figcaption></figure><h2>Agencement intérieur</h2><p>Dressings, placards, bibliothèques et rangements intégrés pour optimiser chaque espace.</p><a className={"expertise-link"} href={"/services/amenagement-interieur"}>Découvrir nos agencements</a></article>
+<article><figure><Image src={"/kaza-refonte/hero.jpg"} alt={"Salon contemporain aux finitions soignées et tons chaleureux"} width={1800} height={1200} loading={"lazy"} sizes="(max-width: 760px) 100vw, 55vw" /><figcaption>Photo d’inspiration · <a href={"https://unsplash.com/photos/modern-living-room-with-beige-furniture-BRgyXJDJKBk"} target={"_blank"} rel={"noopener"}>Alef Morais / Unsplash</a></figcaption></figure><h2>Sols et parquets</h2><p>Conseil, préparation et pose de parquets et revêtements de sol adaptés à votre intérieur.</p><a className={"expertise-link"} href={"/services/pose-parquet"}>Découvrir nos sols</a></article>
+</div>
+</section>
+<section className={"metier-contact"}><div className={"wrap metier-contact-grid"}><div><h2>Parlons de votre projet.</h2><p>Un projet global ou une pièce à réaménager ? Échangeons sur vos besoins.</p></div><div className={"metier-contact-actions"}><a className={"button"} href={"/contact"}>Demander un devis</a><a className={"textlink"} href={"/realisations"}>Découvrir nos réalisations</a></div></div></section>
+</RefonteShell>;}

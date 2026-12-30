@@ -1,3 +1,4 @@
+import RefonteShell from "@/components/RefonteShell";
 import Image from "next/image";
 import Link from "next/link";
 import { createPageMetadata } from "@/lib/metadata";
@@ -78,7 +79,7 @@ const structuredData = {
   ],
 };
 
-export default function AmenagementEscalierSurMesureBayonnePage() {
+function AmenagementEscalierSurMesureBayonnePage() {
   return (
     <div className="bg-white">
       <script
@@ -293,3 +294,5 @@ export default function AmenagementEscalierSurMesureBayonnePage() {
     </div>
   );
 }
+
+export default function Page() { return <RefonteShell className="metier-page legacy-page"><AmenagementEscalierSurMesureBayonnePage /></RefonteShell>; }

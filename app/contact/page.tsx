@@ -1,92 +1,20 @@
-import ContactForm from "@/components/ContactForm";
+import RefonteShell from "@/components/RefonteShell";
 import { createPageMetadata } from "@/lib/metadata";
+import RefonteContactForm from "@/components/RefonteContactForm";
+export const metadata = createPageMetadata({title: "Demande de devis rénovation à Anglet et au Pays basque", description: "Demandez un devis pour votre projet de rénovation, de cuisine, d’agencement ou de sols à Anglet, Biarritz et Bayonne. Contactez Kaza Intérieur.", path: "/contact", });
+export default function Page(){return <RefonteShell className={"metier-page contact-page"}><script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify({"@context": "https://schema.org", "@type": "ContactPage", "name": "Contact et demande de devis", "about": {"@type": "Organization", "name": "Kaza Intérieur", "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "telephone": "+33620400372", "email": "valentin@kaza-interieur.fr", "availableLanguage": "fr"}, "areaServed": [{"@type": "City", "name": "Anglet"}, {"@type": "City", "name": "Biarritz"}, {"@type": "City", "name": "Bayonne"}], "@id": "https://www.kaza-interieur.fr/#kaza-interieur"}}).replace(/</g,"\\u003c")}} /><script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.kaza-interieur.fr/"}, {"@type": "ListItem", "position": 2, "name": "Contact", "item": "https://www.kaza-interieur.fr/contact"}]}).replace(/</g,"\\u003c")}} /><div className={"wrap"}><nav className={"crumbs"} aria-label={"Fil d’Ariane"}><a href={"/"}>Accueil</a><span aria-hidden={"true"}>/</span><span aria-current={"page"}>Contact</span></nav></div>
 
-export const metadata = createPageMetadata({
-  title: "Contact",
-  description:
-    "Contactez Kaza Intérieur à Anglet pour un devis de rénovation ou d’aménagement intérieur.",
-  path: "/contact",
-});
+<section className={"wrap contact-layout"}>
+<div className={"contact-information"}>
+<div className={"metier-copy"}><p className={"location"}><span></span> Anglet · Côte basque</p><h1>Parlons de votre projet</h1><p className={"intro"}>Une rénovation, une nouvelle cuisine ou un espace à aménager ? Parlez-nous de votre projet, même si vous n’avez pas encore défini tous les détails.</p></div>
+<div className={"contact-direct"}><h2>Contact direct</h2><a className={"contact-phone"} href={"tel:+33620400372"}>06 20 40 03 72</a><a className={"contact-mail textlink"} href={"mailto:valentin@kaza-interieur.fr"}>valentin@kaza-interieur.fr</a><p>Basés à Anglet, nous intervenons à Biarritz, Bayonne et dans les communes environnantes.</p></div>
+<div className={"contact-next"}><h2>Et ensuite ?</h2><p>Nous échangeons sur vos besoins, organisons une visite si nécessaire, puis étudions une proposition adaptée au projet.</p></div>
+</div>
 
-export default function ContactPage() {
-  return (
-    <div className="bg-white">
-      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <p className="text-sm font-semibold tracking-widest text-accent uppercase">
-          Contact
-        </p>
-        <h1 className="mt-3 text-3xl font-bold text-primary sm:text-4xl lg:text-5xl">
-          Un projet ? Parlons-en ensemble
-        </h1>
-        <p className="mt-6 max-w-2xl text-base leading-relaxed text-gray-600">
-          Décrivez-moi votre projet cuisine, parquet ou aménagement. Je vous
-          recontacte rapidement pour échanger et, si besoin, organiser une
-          visite sur place.
-        </p>
+<div className={"contact-form-panel"}>
+<h2>Votre demande de devis</h2><p className={"form-required"}>* Champs obligatoires</p>
+<RefonteContactForm />
+</div></section>
 
-        <div className="mt-14 grid gap-12 lg:grid-cols-2 lg:gap-16">
-          <div className="space-y-8">
-            <div>
-              <h2 className="text-lg font-bold text-primary">Coordonnées</h2>
-              <ul className="mt-4 space-y-3 text-base text-gray-600">
-                <li>
-                  <span className="font-semibold text-primary">Nom :</span>{" "}
-                  Valentin Verdon - Kaza
-                </li>
-                <li>
-                  <span className="font-semibold text-primary">Téléphone :</span>{" "}
-                  <a
-                    href="tel:0620400372"
-                    className="text-accent hover:underline"
-                  >
-                    06 20 40 03 72
-                  </a>
-                </li>
-                <li>
-                  <span className="font-semibold text-primary">Email :</span>{" "}
-                  <a
-                    href="mailto:valentin@kaza-interieur.fr"
-                    className="text-accent hover:underline"
-                  >
-                    valentin@kaza-interieur.fr
-                  </a>
-                </li>
-                <li>
-                  <span className="font-semibold text-primary">
-                    Zone d&apos;intervention :
-                  </span>{" "}
-                  Anglet, Biarritz, Bayonne et alentours
-                </li>
-              </ul>
-            </div>
-
-            <div className="border-l-4 border-accent bg-secondary p-6">
-              <p className="text-sm leading-relaxed text-gray-600 italic">
-                &ldquo;Depuis 2020, je transforme les intérieurs avec sérieux et
-                discrétion. Mes clients apprécient mon écoute et ma capacité à
-                concrétiser leurs projets.&rdquo;
-              </p>
-            </div>
-
-            <a
-              href="tel:0620400372"
-              className="inline-block bg-primary px-8 py-3.5 text-sm font-bold tracking-wider text-white transition-opacity hover:opacity-90"
-            >
-              APPELEZ-MOI
-            </a>
-          </div>
-
-          <div className="bg-secondary p-6 sm:p-8">
-            <h2 className="text-lg font-bold text-primary">
-              Demander un devis
-            </h2>
-            <p className="mt-2 mb-6 text-sm text-gray-600">
-              Remplissez le formulaire - Je reviendrai vers vous sous 24h
-            </p>
-            <ContactForm />
-          </div>
-        </div>
-      </section>
-    </div>
-  );
-}
+<section className={"contact-secondary"}><div className={"section wrap contact-secondary-grid"}><div><h2>Vous êtes un professionnel ?</h2><p>Architecte, décorateur ou maître d’œuvre, découvrez les modalités de collaboration proposées par Kaza Intérieur.</p><a className={"textlink"} href={"/professionnels"}>Notre offre professionnelle</a></div><div><h2>Des questions sur votre projet ?</h2><p>Retrouvez les réponses sur les prestations, le déroulement des travaux et notre zone d’intervention.</p><a className={"textlink"} href={"/faq"}>Questions fréquentes</a></div></div></section>
+</RefonteShell>;}

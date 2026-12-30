@@ -1,455 +1,54 @@
-import Image from "next/image";
-import Link from "next/link";
+import RefonteShell from "@/components/RefonteShell";
 import { createPageMetadata } from "@/lib/metadata";
-import { SITE_URL } from "@/lib/site-config";
+import Image from "next/image";
+export const metadata = createPageMetadata({title: "Pose de parquet et revêtements de sol à Anglet", description: "Conseil et pose de parquet massif, contrecollé, sol stratifié, vinyle LVT et PVC à Anglet, Biarritz, Bayonne et sur la Côte basque.", path: "/services/pose-parquet", });
+export default function Page(){return <RefonteShell className={"metier-page sols-page"}><script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify({"@context": "https://schema.org", "@type": "Service", "name": "Parquets et revêtements de sol", "serviceType": "Conseil et pose de parquets, sols stratifiés et vinyles", "provider": {"@type": "Organization", "name": "Kaza Intérieur", "@id": "https://www.kaza-interieur.fr/#kaza-interieur"}, "areaServed": [{"@type": "City", "name": "Anglet"}, {"@type": "City", "name": "Biarritz"}, {"@type": "City", "name": "Bayonne"}, {"@type": "City", "name": "Bidart"}, {"@type": "City", "name": "Bassussarry"}, {"@type": "City", "name": "Arcangues"}], "@id": "https://www.kaza-interieur.fr/services/pose-parquet#service"}).replace(/</g,"\\u003c")}} /><script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.kaza-interieur.fr/"}, {"@type": "ListItem", "position": 2, "name": "Expertises", "item": "https://www.kaza-interieur.fr/services"}, {"@type": "ListItem", "position": 3, "name": "Sols et parquets", "item": "https://www.kaza-interieur.fr/services/pose-parquet"}]}).replace(/</g,"\\u003c")}} /><div className={"wrap"}><nav className={"crumbs"} aria-label={"Fil d’Ariane"}><a href={"/"}>Accueil</a><span aria-hidden={"true"}>/</span><a href={"/services"}>Expertises</a><span aria-hidden={"true"}>/</span><span aria-current={"page"}>Sols et parquets</span></nav></div>
+<section className={"wrap metier-hero"}>
+<div className={"metier-copy"}><p className={"location"}><span></span> Anglet · Côte basque</p>
+<h1>Parquets et revêtements de sol</h1>
+<p className={"intro"}>À Anglet, Biarritz, Bayonne et sur la Côte basque, Kaza Intérieur vous accompagne dans le choix et la pose de parquets, de sols stratifiés et de revêtements vinyles, pour une pièce ou l’ensemble de votre logement.</p>
+<div className={"actions"}><a className={"button"} href={"/contact?projet=Sols%20et%20parquets"}>Parlons de votre projet</a><a className={"secondary"} href={"#revetements"}>Découvrir les revêtements</a></div></div>
+<figure><Image src={"/kaza-refonte/salon.jpg"} alt={"Salon ouvert sur une cuisine, avec sol effet bois et mobilier intégré"} width={1400} height={933} fetchPriority={"high"} sizes="(max-width: 760px) 100vw, 55vw" /><figcaption>Photo d’inspiration · <a href={"https://unsplash.com/photos/spacious-living-room-and-kitchen-with-wooden-built-in-shelves-p_9w69xML7o"} target={"_blank"} rel={"noopener"}>Clay Banks / Unsplash</a></figcaption></figure>
+</section>
+<div className={"trust"}><div className={"wrap trust-row"}><div><span className={"mark"}></span>Choix adapté à votre intérieur</div><div><span className={"mark"}></span>Attention portée au support</div><div><span className={"mark"}></span>Pose et finitions soignées</div></div></div>
 
-const pagePath = "/services/pose-parquet";
-const pageUrl = `${SITE_URL}${pagePath}`;
+<section className={"renovation-expertises sols-design"} id={"revetements"}><div className={"wrap renovation-expertises-inner"}>
+<div className={"renovation-expertises-heading"}><h2>Un sol adapté à votre intérieur.</h2><p>Le choix du matériau dépend de vos usages, de l’esthétique recherchée, de votre budget et des contraintes du logement.</p></div>
+<div className={"renovation-expertises-grid"}>
+<article><h3>Parquet contrecollé</h3><p>Une surface en bois véritable sur une structure multicouche, à choisir selon le support et le type de pose.</p></article>
+<article><h3>Parquet massif</h3><p>Le caractère du bois naturel : essence, dimensions des lames et finitions définies selon votre projet.</p></article>
+<article><h3>Sol stratifié</h3><p>Une alternative aux décors variés, notamment bois, à sélectionner selon l’usage et les caractéristiques du produit.</p></article>
+<article><h3>Sol vinyle LVT et PVC</h3><p>Des revêtements aux aspects bois ou minéraux, adaptés aux besoins de confort, d’entretien et de rénovation selon la pièce.</p></article>
+</div>
+<p className={"renovation-expertises-note sols-related"}>Le sol fait partie d’un projet plus global ? Découvrez aussi notre expertise en <a href={"/services/renovation-interieure"}>rénovation intérieure</a>, <a href={"/services/cuisines"}>conception de cuisines</a> et <a href={"/services/amenagement-interieur"}>agencement intérieur</a>.</p>
+</div></section>
 
-export const metadata = createPageMetadata({
-  title: "Pose de parquet à Anglet, Biarritz et Bayonne",
-  description:
-    "Pose de parquet massif, contrecollé ou stratifié à Anglet, Biarritz et Bayonne : pose flottante ou collée, sous-couche, plinthes et finitions.",
-  path: pagePath,
-});
+<section className={"renovation-method"} id={"methode"}><div className={"wrap renovation-method-inner"}>
+<h2>Du choix du sol aux finitions.</h2>
+<ol className={"renovation-method-steps"}>
+<li><div><h3>Premier échange et visite technique</h3><p>Nous étudions les pièces, les surfaces, vos usages, l’état du sol existant et votre budget.</p></div></li>
+<li><div><h3>Choix du revêtement et du type de pose</h3><p>Nous définissons le matériau, le sens des lames, les finitions et la méthode de pose adaptée au support.</p></div></li>
+<li><div><h3>Préparation du support</h3><p>Selon le devis convenu, nous préparons le sol existant et prévoyons les travaux nécessaires avant installation.</p></div></li>
+<li><div><h3>Pose et finitions</h3><p>Nous réalisons la pose en soignant les coupes, les plinthes, les seuils et les raccords entre les pièces.</p></div></li>
+</ol>
+<a className={"button"} href={"/contact?projet=Sols%20et%20parquets"}>Présenter mon projet</a>
+</div></section>
 
-const parquetTypes = [
-  {
-    title: "Parquet massif",
-    description:
-      "Un sol authentique et durable, choisi selon les contraintes du support, la pièce et le rendu recherché.",
-  },
-  {
-    title: "Parquet contrecollé",
-    description:
-      "Une solution stable et polyvalente, adaptée à de nombreux projets en pose flottante ou collée.",
-  },
-  {
-    title: "Sol stratifié",
-    description:
-      "Une alternative décorative au parquet, résistante et facile à entretenir, généralement posée en flottant.",
-  },
-];
+<section className={"section wrap metier-projects sols-projects"}>
+<div className={"section-heading"}><h2>Nos réalisations de sols et parquets.</h2><a className={"textlink"} href={"/realisations"}>Tous nos projets</a></div>
+<div className={"metier-proof-grid sols-project-grid"}>
+<article><p className={"metier-place"}>Biarritz</p><h3><a href={"/realisations/pose-parquet-massif-biarritz"}>Pose de parquet massif</a></h3></article>
+<article><p className={"metier-place"}>Anglet</p><h3><a href={"/realisations/pose-parquet-contrecolle-anglet"}>Pose de parquet</a></h3></article>
+</div></section>
 
-const steps = [
-  {
-    number: "01",
-    title: "Analyse du projet",
-    description:
-      "Échange sur vos usages, vos attentes esthétiques, la surface et les contraintes du logement.",
-  },
-  {
-    number: "02",
-    title: "Contrôle du support",
-    description:
-      "Vérification de l'état, de la planéité et de la compatibilité du support avec la pose envisagée.",
-  },
-  {
-    number: "03",
-    title: "Pose du revêtement",
-    description:
-      "Mise en œuvre soignée du parquet, de la sous-couche éventuelle et des raccords entre les pièces.",
-  },
-  {
-    number: "04",
-    title: "Finitions",
-    description:
-      "Pose des plinthes, finitions acryliques et contrôle final de l’ensemble du chantier.",
-  },
-];
+<section className={"section wrap metier-faq"}><div><p className={"location"}><span></span> Préparer votre projet</p><h2>Vos questions sur les sols et parquets.</h2><p className={"metier-faq-intro"}>Nous intervenons à Anglet, Biarritz, Bayonne, Bidart, Bassussarry, Arcangues et dans les communes environnantes.</p><a className={"textlink"} href={"/faq"}>Toutes les questions fréquentes</a></div>
+<div className={"metier-questions"}>
+<details><summary>Quelle différence entre un parquet et un stratifié ?</summary><p>Le parquet massif ou contrecollé présente une surface en bois véritable. Le stratifié reproduit un décor à l’aide d’une couche décorative protégée. Le choix dépend notamment de vos attentes esthétiques, de l’usage et du budget.</p></details>
+<details><summary>Peut-on poser un nouveau sol sur l’ancien carrelage ?</summary><p>Cela dépend du revêtement choisi, de l’état et de la planéité du support, des hauteurs disponibles et des prescriptions du fabricant. Une visite permet d’étudier la solution envisageable.</p></details>
+<details><summary>Combien coûte la rénovation d’un sol ?</summary><p>Le coût varie selon la surface, le revêtement, la préparation nécessaire, le type de pose et les finitions à prévoir. Une proposition est établie sur la base de votre projet.</p></details>
+<details><summary>Quelle différence entre un sol vinyle LVT et un stratifié ?</summary><p>Le vinyle LVT est un revêtement synthétique, tandis que le stratifié repose généralement sur un panneau de fibres de bois avec une couche décorative protégée. La résistance à l’humidité, le confort et les conditions de pose varient selon les produits. Nous étudions la solution la plus adaptée à votre logement.</p></details>
+<details><summary>Pouvez-vous intégrer la pose du sol à un projet de rénovation plus large ?</summary><p>Oui, nous étudions les prestations qui s’articulent avec le projet, notamment la cuisine et les agencements, selon le périmètre défini ensemble.</p></details>
+</div></section>
 
-const faqItems = [
-  {
-    question: "Quel est le prix d’une pose de parquet ?",
-    answer:
-      "Le tarif dépend du type de parquet, de la méthode de pose, de l’état du sol existant, de la surface et des finitions demandées. Un devis clair et détaillé est établi après l’analyse de votre projet.",
-  },
-  {
-    question: "Faut-il choisir une pose flottante ou collée ?",
-    answer:
-      "La pose flottante convient à de nombreux parquets contrecollés et sols stratifiés. La pose collée, souvent utilisée pour le parquet massif ou contrecollé, fixe directement les lames sur un sol préparé. Le choix dépend du parquet, du support et des contraintes de votre logement.",
-  },
-  {
-    question: "La sous-couche acoustique est-elle nécessaire ?",
-    answer:
-      "En pose flottante, une sous-couche est nécessaire, sauf lorsqu’elle est déjà intégrée au revêtement. Elle est choisie selon la nature du support et les besoins acoustiques du logement.",
-  },
-  {
-    question: "Pouvez-vous poser les plinthes et réaliser les finitions ?",
-    answer:
-      "Oui. La prestation comprend la découpe et la pose des plinthes ainsi que les finitions acryliques pour obtenir un résultat propre et uniforme.",
-  },
-  {
-    question: "Faut-il retirer l’ancien sol avant la pose ?",
-    answer:
-      "Pas systématiquement. Certains revêtements peuvent être conservés s’ils sont stables, suffisamment plats et compatibles avec le nouveau parquet. L’état du sol et le passage sous les portes sont vérifiés avant de retenir la solution adaptée.",
-  },
-  {
-    question: "Combien de temps dure un chantier de parquet ?",
-    answer:
-      "La durée dépend de la surface, du nombre de pièces, de la préparation nécessaire et des finitions. Le délai estimé et l’organisation du chantier sont précisés avant le début des travaux.",
-  },
-];
-
-const structuredData = {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Service",
-      "@id": `${pageUrl}#service`,
-      name: "Pose de parquet à Anglet, Biarritz et Bayonne",
-      serviceType: "Pose de parquet",
-      description:
-        "Pose de parquet massif, contrecollé et de sol stratifié, en pose flottante ou collée, avec plinthes et finitions.",
-      url: pageUrl,
-      provider: { "@id": `${SITE_URL}/#business` },
-      areaServed: [
-        { "@type": "City", name: "Anglet" },
-        { "@type": "City", name: "Biarritz" },
-        { "@type": "City", name: "Bayonne" },
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Prestations de pose de parquet",
-        itemListElement: [
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Pose flottante" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Pose collée" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Pose de plinthes et finitions" } },
-        ],
-      },
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": `${pageUrl}#breadcrumb`,
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Accueil",
-          item: SITE_URL,
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Services",
-          item: `${SITE_URL}/services`,
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Pose de parquet",
-          item: pageUrl,
-        },
-      ],
-    },
-  ],
-};
-
-export default function PoseParquetPage() {
-  return (
-    <div className="bg-white">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
-        }}
-      />
-
-      <section className="container-site grid items-center gap-12 py-16 lg:grid-cols-2 lg:gap-16 lg:py-24">
-        <div>
-          <p className="text-sm font-semibold tracking-widest text-accent uppercase">
-            Pose de parquet
-          </p>
-          <h1 className="heading-h1 mt-3">
-            Pose de parquet à Anglet, Biarritz et Bayonne
-          </h1>
-          <p className="body-text mt-6 max-w-2xl text-gray-600">
-            Kaza vous accompagne dans le choix et la pose de votre parquet :
-            massif, contrecollé ou sol stratifié, en pose flottante ou collée.
-            Le support, les usages et les finitions sont étudiés pour obtenir un
-            résultat durable et harmonieux.
-          </p>
-          <div className="mt-8 flex flex-wrap gap-4">
-            <Link
-              href="/contact"
-              className="btn-cta bg-accent px-7 py-3.5 text-sm font-bold tracking-wider text-white"
-            >
-              Demander un devis
-            </Link>
-            <a
-              href="tel:0620400372"
-              className="btn-outline px-7 py-3.5 text-sm font-bold tracking-wider"
-            >
-              06 20 40 03 72
-            </a>
-          </div>
-        </div>
-
-        <div className="relative aspect-[4/3] overflow-hidden rounded-lg">
-          <Image
-            src="/services/service-parquet.webp"
-            alt="Pose de parquet en bois par Kaza au Pays basque"
-            fill
-            preload
-            sizes="(max-width: 1024px) 100vw, 50vw"
-            className="object-cover"
-          />
-        </div>
-      </section>
-
-      <section className="border-y border-gray-100 bg-secondary">
-        <div className="container-site grid grid-cols-1 gap-6 py-8 text-center sm:grid-cols-2 lg:grid-cols-4">
-          {[
-            "Conseil adapté au support",
-            "Protection du chantier",
-            "Finitions contrôlées",
-            "RC Pro & décennale à jour",
-          ].map((item) => (
-            <p key={item} className="text-sm font-semibold text-primary">
-              {item}
-            </p>
-          ))}
-        </div>
-      </section>
-
-      <section className="container-site section-pad">
-        <div className="mx-auto max-w-3xl text-center">
-          <p className="text-xs font-semibold tracking-[0.22em] text-accent uppercase">
-            Les revêtements
-          </p>
-          <h2 className="heading-h2 mt-3">Quel parquet choisir ?</h2>
-          <p className="body-text mt-5 text-gray-600">
-            Le bon revêtement dépend de l&apos;usage de la pièce, de votre budget,
-            du support existant et de l&apos;esthétique recherchée.
-          </p>
-        </div>
-        <div className="mt-12 grid gap-6 md:grid-cols-3">
-          {parquetTypes.map((item) => (
-            <article key={item.title} className="rounded-lg bg-secondary p-8">
-              <h3 className="text-xl font-bold text-primary">{item.title}</h3>
-              <p className="body-text mt-4 text-gray-600">{item.description}</p>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section className="section-pad bg-primary text-white">
-        <div className="container-site grid gap-12 lg:grid-cols-2 lg:gap-16">
-          <div>
-            <p className="text-xs font-semibold tracking-[0.22em] text-accent uppercase">
-              Pose flottante
-            </p>
-            <h2 className="mt-3 text-3xl font-bold">Rapide et polyvalente</h2>
-            <p className="body-text mt-5 !text-white">
-              Les lames sont assemblées entre elles sans être collées au sol.
-              Elles reposent sur une sous-couche adaptée au support et aux
-              besoins acoustiques du logement. Les découpes et les seuils sont
-              réalisés avec précision, tandis qu&apos;un espace est conservé en
-              périphérie afin de permettre au parquet de se dilater
-              naturellement.
-            </p>
-          </div>
-          <div>
-            <p className="text-xs font-semibold tracking-[0.22em] text-accent uppercase">
-              Pose collée
-            </p>
-            <h2 className="mt-3 text-3xl font-bold">Une excellente tenue dans le temps</h2>
-            <p className="body-text mt-5 !text-white">
-              Le parquet est collé directement sur le sol, après avoir vérifié
-              qu&apos;il est propre, sec, stable et suffisamment plat. Cette
-              technique demande une préparation rigoureuse et crée une liaison
-              directe entre le sol et le parquet.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section className="section-pad bg-secondary">
-        <div className="container-site grid items-center gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
-          <div>
-            <p className="text-xs font-semibold tracking-[0.22em] text-accent uppercase">
-              Pose collée à Biarritz
-            </p>
-            <h2 className="heading-h2 mt-3">
-              Pose de parquet massif à Biarritz – 10 m²
-            </h2>
-            <p className="body-text mt-5 text-gray-600">
-              Ce chantier illustre les différentes étapes d&apos;une pose collée :
-              application régulière de la colle sur le support, mise en place
-              progressive des lames de parquet massif, respect des jeux
-              périphériques puis réalisation des finitions.
-            </p>
-            <p className="body-text mt-4 text-gray-600">
-              Le collage direct permet d&apos;obtenir un parquet stable et un rendu
-              chaleureux, ici adapté à la rénovation d&apos;une chambre à Biarritz.
-            </p>
-            <Link
-              href="/realisations/pose-parquet-massif-biarritz"
-              className="btn-outline mt-8 inline-block px-6 py-3 text-sm font-bold tracking-wider"
-            >
-              Voir cette réalisation
-            </Link>
-          </div>
-
-          <div className="grid gap-4 sm:grid-cols-2">
-            <figure>
-              <div className="relative aspect-[4/3] overflow-hidden rounded-lg bg-gray-200">
-                <Image
-                  src="/projects/project-5-parquet-massif-biarritz/pose-parquet-massif-colle-biarritz-en-cours.webp"
-                  alt="Pose collée de parquet massif en cours dans une chambre à Biarritz"
-                  fill
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 30vw"
-                  className="object-cover object-[center_48%]"
-                />
-              </div>
-              <figcaption className="mt-3 text-sm text-gray-500">
-                Encollage du support et pose progressive des lames
-              </figcaption>
-            </figure>
-            <figure>
-              <div className="relative aspect-[4/3] overflow-hidden rounded-lg bg-gray-200">
-                <Image
-                  src="/projects/project-5-parquet-massif-biarritz/pose-parquet-massif-colle-biarritz-chambre.webp"
-                  alt="Chambre de 10 mètres carrés avec parquet massif collé à Biarritz"
-                  fill
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 30vw"
-                  className="object-cover object-[center_42%]"
-                />
-              </div>
-              <figcaption className="mt-3 text-sm text-gray-500">
-                Résultat après la pose du parquet et des plinthes
-              </figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <section className="container-site section-pad">
-        <div className="mx-auto max-w-3xl text-center">
-          <p className="text-xs font-semibold tracking-[0.22em] text-accent uppercase">
-            Le déroulement
-          </p>
-          <h2 className="heading-h2 mt-3">Une pose préparée étape par étape</h2>
-        </div>
-        <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-          {steps.map((step) => (
-            <article key={step.number} className="border-t-2 border-accent pt-6">
-              <span className="text-sm font-bold text-accent">{step.number}</span>
-              <h3 className="mt-3 text-lg font-bold text-primary">{step.title}</h3>
-              <p className="mt-3 text-sm leading-6 text-gray-600">
-                {step.description}
-              </p>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section className="section-pad bg-secondary">
-        <div className="container-site">
-          <div className="grid items-end gap-8 lg:grid-cols-[1fr_auto]">
-            <div>
-              <p className="text-xs font-semibold tracking-[0.22em] text-accent uppercase">
-                Pose collée à Anglet
-              </p>
-              <h2 className="heading-h2 mt-3">
-                Pose de parquet contrecollé à Anglet – 66 m²
-              </h2>
-              <p className="body-text mt-5 max-w-3xl text-gray-600">
-                Pose collée de parquet contrecollé sur sous-couche acoustique
-                dans le salon-séjour, le couloir et les deux chambres. Le
-                chantier comprend également la pose des plinthes et les
-                finitions périphériques.
-              </p>
-            </div>
-            <Link
-              href="/realisations/pose-parquet-contrecolle-anglet"
-              className="btn-outline inline-block px-6 py-3 text-sm font-bold tracking-wider"
-            >
-              Voir cette réalisation
-            </Link>
-          </div>
-
-          <div className="mt-10 grid gap-4 md:grid-cols-3">
-            {[
-              {
-                src: "/projects/project-4-parquet-anglet/pose-parquet-contrecolle-anglet-salon.webp",
-                alt: "Parquet contrecollé posé dans un salon à Anglet",
-              },
-              {
-                src: "/projects/project-4-parquet-anglet/pose-parquet-contrecolle-anglet-couloir.webp",
-                alt: "Pose de parquet contrecollé dans le couloir d'un logement à Anglet",
-              },
-              {
-                src: "/projects/project-4-parquet-anglet/pose-parquet-contrecolle-anglet-chambre.webp",
-                alt: "Parquet contrecollé posé dans une chambre à Anglet",
-              },
-            ].map((image) => (
-              <div
-                key={image.src}
-                className="relative aspect-[4/3] overflow-hidden rounded-lg bg-gray-200"
-              >
-                <Image
-                  src={image.src}
-                  alt={image.alt}
-                  fill
-                  sizes="(max-width: 768px) 100vw, 33vw"
-                  className="object-cover"
-                />
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="container-site section-pad grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
-        <div>
-          <p className="text-xs font-semibold tracking-[0.22em] text-accent uppercase">
-            Zone d&apos;intervention
-          </p>
-          <h2 className="heading-h2 mt-3">La Côte basque et ses alentours</h2>
-          <p className="body-text mt-5 text-gray-600">
-            Kaza intervient principalement à Anglet, Biarritz, Bayonne et dans
-            les communes alentour pour vos projets de pose de parquet et
-            d&apos;aménagement intérieur.
-          </p>
-        </div>
-        <div>
-          <p className="text-xs font-semibold tracking-[0.22em] text-accent uppercase">
-            Questions fréquentes
-          </p>
-          <div className="mt-5 divide-y divide-gray-200 border-y border-gray-200">
-            {faqItems.map((item) => (
-              <details key={item.question} className="group py-5">
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-6 font-semibold text-primary">
-                  {item.question}
-                  <span className="text-xl text-accent transition-transform group-open:rotate-45">
-                    +
-                  </span>
-                </summary>
-                <p className="mt-4 pr-10 text-sm leading-7 text-gray-600">
-                  {item.answer}
-                </p>
-              </details>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="bg-accent text-white">
-        <div className="container-site py-14 text-center lg:py-16">
-          <h2 className="text-3xl font-bold">Vous avez un projet de parquet ?</h2>
-          <p className="mx-auto mt-4 max-w-2xl leading-7 text-white/90">
-            Présentez votre projet à Kaza pour obtenir une première réponse et
-            un devis adapté à votre intérieur.
-          </p>
-          <Link
-            href="/contact"
-            className="mt-7 inline-block bg-white px-8 py-3.5 text-sm font-bold tracking-wider text-primary transition-colors hover:bg-secondary"
-          >
-            Parler de mon projet
-          </Link>
-        </div>
-      </section>
-    </div>
-  );
-}
+<section className={"metier-contact"}><div className={"wrap metier-contact-grid"}><div><h2>Parlons de votre projet de sol.</h2><p>Indiquez-nous les pièces concernées, la superficie et le type de sol envisagé.</p></div><div className={"metier-contact-actions"}><a className={"button"} href={"/contact?projet=Sols%20et%20parquets"}>Parlons de votre projet</a><a className={"textlink"} href={"tel:+33620400372"}>06 20 40 03 72</a></div></div></section>
+</RefonteShell>;}

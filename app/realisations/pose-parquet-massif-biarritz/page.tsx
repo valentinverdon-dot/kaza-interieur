@@ -1,3 +1,4 @@
+import RefonteShell from "@/components/RefonteShell";
 import Image from "next/image";
 import Link from "next/link";
 import { createPageMetadata } from "@/lib/metadata";
@@ -79,7 +80,7 @@ const structuredData = {
   ],
 };
 
-export default function PoseParquetMassifBiarritzPage() {
+function PoseParquetMassifBiarritzPage() {
   return (
     <div className="bg-white">
       <script
@@ -280,3 +281,5 @@ export default function PoseParquetMassifBiarritzPage() {
     </div>
   );
 }
+
+export default function Page() { return <RefonteShell className="metier-page legacy-page"><PoseParquetMassifBiarritzPage /></RefonteShell>; }

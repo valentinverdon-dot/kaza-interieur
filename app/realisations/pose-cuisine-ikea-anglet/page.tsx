@@ -1,3 +1,4 @@
+import RefonteShell from "@/components/RefonteShell";
 import Image from "next/image";
 import Link from "next/link";
 import { createPageMetadata } from "@/lib/metadata";
@@ -50,7 +51,7 @@ const structuredData = {
       description:
         "Réalisation à Anglet : dépose de l'ancienne cuisine puis installation complète d'une cuisine IKEA en L, avec plan de travail, crédence et finitions.",
       isPartOf: { "@id": `${SITE_URL}/#website` },
-      about: { "@id": `${SITE_URL}/services/pose-cuisine#service` },
+      about: { "@id": `${SITE_URL}/services/cuisines#service` },
       primaryImageOfPage: {
         "@type": "ImageObject",
         url: `${SITE_URL}${cuisineEnLImage}`,
@@ -83,7 +84,7 @@ const structuredData = {
   ],
 };
 
-export default function PoseCuisineIkeaAngletPage() {
+function PoseCuisineIkeaAngletPage() {
   return (
     <div className="bg-white">
       <script
@@ -217,7 +218,7 @@ export default function PoseCuisineIkeaAngletPage() {
             <p className="body-text mt-4 text-gray-600">
               Cette réalisation illustre concrètement{" "}
               <Link
-                href="/services/pose-cuisine"
+                href="/services/cuisines"
                 className="font-semibold text-primary underline underline-offset-4 transition-colors duration-300 ease-out hover:text-accent"
               >
                 notre service de pose de cuisine
@@ -280,7 +281,7 @@ export default function PoseCuisineIkeaAngletPage() {
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <Link
-              href="/services/pose-cuisine"
+              href="/services/cuisines"
               className="btn-cta inline-block w-full bg-accent px-8 py-3.5 text-center text-sm font-bold tracking-wider text-white sm:w-auto"
             >
               Découvrir notre service de pose de cuisine
@@ -297,3 +298,5 @@ export default function PoseCuisineIkeaAngletPage() {
     </div>
   );
 }
+
+export default function Page() { return <RefonteShell className="metier-page legacy-page"><PoseCuisineIkeaAngletPage /></RefonteShell>; }

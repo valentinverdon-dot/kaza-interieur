@@ -1,527 +1,75 @@
-import Image from "next/image";
-import Link from "next/link";
+import RefonteShell from "@/components/RefonteShell";
 import { createPageMetadata } from "@/lib/metadata";
-import { SITE_URL } from "@/lib/site-config";
+import Image from "next/image";
+export const metadata = createPageMetadata({title: "Rénovation maison et appartement au Pays basque", description: "Rénovez votre maison ou appartement au Pays basque avec Kaza Intérieur : cuisines, salles de bains, agencement, sols et travaux de rénovation. Parlons de votre projet.", path: "/services/renovation-interieure", });
+export default function Page(){return <RefonteShell className={"metier-page renovation-page"}><script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify({"@context": "https://schema.org", "@type": "Service", "name": "Rénovation intérieure de maisons et d’appartements", "serviceType": "Rénovation intérieure et aménagement", "provider": {"@type": "Organization", "name": "Kaza Intérieur", "@id": "https://www.kaza-interieur.fr/#kaza-interieur"}, "areaServed": [{"@type": "City", "name": "Anglet"}, {"@type": "City", "name": "Biarritz"}, {"@type": "City", "name": "Bayonne"}, {"@type": "City", "name": "Bidart"}, {"@type": "City", "name": "Bassussarry"}, {"@type": "City", "name": "Arcangues"}], "description": "Rénovation intérieure de maisons et d’appartements : cuisines, salles de bains, agencement, sols et finitions, avec un réseau d’artisans spécialisés selon les besoins et le périmètre défini pour chaque projet.", "@id": "https://www.kaza-interieur.fr/services/renovation-interieure#service"}).replace(/</g,"\\u003c")}} /><script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.kaza-interieur.fr/"}, {"@type": "ListItem", "position": 2, "name": "Expertises", "item": "https://www.kaza-interieur.fr/services"}, {"@type": "ListItem", "position": 3, "name": "Rénovation intérieure", "item": "https://www.kaza-interieur.fr/services/renovation-interieure"}]}).replace(/</g,"\\u003c")}} /><div className={"wrap"}><nav className={"crumbs"} aria-label={"Fil d’Ariane"}><a href={"/"}>Accueil</a><span aria-hidden={"true"}>/</span><a href={"/services"}>Expertises</a><span aria-hidden={"true"}>/</span><span aria-current={"page"}>Rénovation intérieure</span></nav></div>
+<section className={"wrap metier-hero"}>
+<div className={"metier-copy"}>
+<p className={"location"}><span></span> Anglet · Côte basque</p>
+<h1>Rénovation de maisons et d’appartements au Pays basque</h1>
+<p className={"intro"}>Vous venez d’acquérir un logement ou souhaitez rénover votre intérieur ? Basée à Anglet, Kaza Intérieur accompagne vos projets de rénovation de maisons et d’appartements, de la définition des besoins à la réalisation des travaux convenus.</p>
+<div className={"actions"}><a className={"button"} href={"/contact?projet=R%C3%A9novation%20int%C3%A9rieure"}>Échanger sur mon projet</a><a className={"secondary"} href={"#travaux"}>Découvrir nos solutions</a></div>
+</div>
+<figure><Image src={"/kaza-refonte/salon.jpg"} alt={"Intérieur de maison rénové en bois clair et tons naturels, cuisine ouverte sur le salon"} width={1400} height={933} fetchPriority={"high"} sizes="(max-width: 760px) 100vw, 55vw" /><figcaption>Photo d’inspiration · <a href={"https://unsplash.com/photos/spacious-living-room-and-kitchen-with-wooden-built-in-shelves-p_9w69xML7o"} target={"_blank"} rel={"noopener"}>Clay Banks / Unsplash</a></figcaption></figure>
+</section>
+<div className={"trust"}><div className={"wrap trust-row"}><div><span className={"mark"}></span>Une entreprise locale</div><div><span className={"mark"}></span>Un projet défini ensemble</div><div><span className={"mark"}></span>Un devis adapté à vos besoins</div></div></div>
 
-const pagePath = "/services/renovation-interieure";
-const pageUrl = `${SITE_URL}${pagePath}`;
+<section className={"section wrap metier-types"} id={"types"}>
+<div className={"section-heading"}><h2>Des projets de rénovation adaptés à votre logement.</h2><p>Que vous souhaitiez moderniser votre logement ou repenser plusieurs pièces, nous étudions votre projet dans son ensemble.</p></div>
+<div className={"metier-type-grid"}>
+<article><h3>Rénovation d’appartement</h3><p>Après un achat immobilier, avant un emménagement ou pour améliorer votre quotidien, nous repensons les espaces et les usages : cuisine, salle de bains, sols, murs et rangements. Nous définissons les travaux en tenant compte de la configuration de l’appartement, des contraintes et de votre budget.</p></article>
+<article><h3>Rénovation de maison</h3><p>Moderniser les pièces de vie, rénover une cuisine ou une salle de bains, revoir les cloisons, les revêtements et les finitions : nous privilégions une vision d’ensemble pour créer un intérieur cohérent, qu’il s’agisse de votre résidence principale ou secondaire.</p></article>
+</div>
+</section>
 
-export const metadata = createPageMetadata({
-  title: "Rénovation intérieure à Anglet, Biarritz et Bayonne",
-  description:
-    "Kaza Intérieur accompagne vos projets de rénovation intérieure à Anglet, Biarritz et Bayonne : cloisons, sols, agencement, cuisine et finitions.",
-  path: pagePath,
-});
+<section className={"renovation-expertises"} id={"travaux"}><div className={"wrap renovation-expertises-inner"}>
+<div className={"renovation-expertises-heading"}><h2>Des travaux de rénovation qui se complètent.</h2><p>Nos expertises et notre réseau d’artisans spécialisés, selon les besoins de votre projet.</p></div>
+<div className={"renovation-expertises-layout"}>
+<figure><Image src={"/kaza-refonte/hero.jpg"} alt={"Salon aux finitions soignées et aux tons chaleureux"} width={1800} height={1200} loading={"lazy"} sizes="(max-width: 760px) 100vw, 55vw" /><figcaption>Photo d’inspiration · <a href={"https://unsplash.com/photos/modern-living-room-with-beige-furniture-BRgyXJDJKBk"} target={"_blank"} rel={"noopener"}>Alef Morais / Unsplash</a></figcaption></figure>
+<div className={"renovation-expertises-grid"}>
+<article><h3><a href={"/services/cuisines"}>Conception de cuisines</a></h3><p>Des cuisines personnalisées, de la conception à la fourniture et à l’installation.</p></article>
+<article><h3>Rénovation de salles de bains</h3><p>Aménagement, douche, sanitaires, revêtements et rangements adaptés.</p></article>
+<article><h3><a href={"/services/amenagement-interieur"}>Agencement intérieur</a></h3><p>Dressings, placards, bibliothèques et rangements intégrés sur mesure.</p></article>
+<article><h3><a href={"/services/pose-parquet"}>Parquets et revêtements de sol</a></h3><p>Choix des matériaux, préparation et pose des sols pour un intérieur cohérent.</p></article>
+<article><h3>Cloisons, murs et finitions</h3><p>Plâtrerie, cloisons, maçonnerie adaptée, peinture et finitions.</p></article>
+<article><h3>Installations techniques</h3><p>Électricité, plomberie et climatisation, avec notre réseau d’artisans.</p></article>
+</div></div>
+<p className={"renovation-expertises-note"}>Le périmètre des travaux, les intervenants et les modalités de collaboration sont définis avec vous avant tout engagement.</p>
+</div></section>
 
-const situations = [
-  "Rénovation d’un appartement ou d’une maison",
-  "Rénovation avant emménagement",
-  "Transformation de plusieurs pièces",
-  "Réorganisation des volumes",
-  "Modernisation d’un intérieur existant",
-  "Rénovation des sols et des aménagements",
-];
+<section className={"section wrap metier-projects"}>
+<div className={"section-heading"}><h2>Nos réalisations au Pays basque</h2><a className={"textlink"} href={"/realisations"}>Tous nos projets</a></div>
+<div className={"metier-proof-grid"}>
+<article><p className={"metier-place"}>Anglet</p><h3><a href={"/realisations/pose-cuisine-ixina-anglet"}>Installation de cuisine</a></h3></article>
+<article><p className={"metier-place"}>Bayonne</p><h3><a href={"/realisations/amenagement-escalier-sur-mesure-bayonne"}>Agencement d’un escalier</a></h3></article>
+<article><p className={"metier-place"}>Biarritz</p><h3><a href={"/realisations/pose-parquet-massif-biarritz"}>Pose de parquet massif</a></h3></article>
+</div>
 
-const workFamilies: {
-  title: string;
-  description: string;
-  href?: string;
-  linkLabel?: string;
-}[] = [
-  {
-    title: "Cloisons & transformation des espaces",
-    description:
-      "Création ou modification de cloisons, doublages, faux plafonds et travaux de placo pour adapter la distribution et les volumes de votre intérieur.",
-  },
-  {
-    title: "Parquet & revêtements de sol",
-    description:
-      "Pose de parquet massif ou contrecollé, sol stratifié et autres revêtements adaptés au projet, avec contrôle et préparation du support lorsque nécessaire.",
-    href: "/services/pose-parquet",
-    linkLabel: "Découvrir la pose de parquet",
-  },
-  {
-    title: "Agencement & menuiserie intérieure",
-    description:
-      "Dressings, placards, rangements, habillages et solutions d’aménagement permettant d’optimiser les volumes et les usages.",
-    href: "/services/amenagement-interieur",
-    linkLabel: "Découvrir l’aménagement intérieur",
-  },
-  {
-    title: "Cuisine",
-    description:
-      "Dépose de l’existant, préparation de l’espace, installation des meubles, plans de travail, équipements et finitions dans le cadre du projet de rénovation.",
-    href: "/services/pose-cuisine",
-    linkLabel: "Découvrir la pose de cuisine",
-  },
-  {
-    title: "Finitions & travaux complémentaires",
-    description:
-      "Selon le projet, certaines interventions complémentaires peuvent être nécessaires, notamment en peinture, plomberie ou électricité. Lorsqu’elles ne relèvent pas directement de nos métiers, elles peuvent être réalisées avec des professionnels partenaires adaptés aux travaux.",
-  },
-];
+</section>
 
-const steps = [
-  {
-    number: "01",
-    title: "Premier échange",
-    description:
-      "Nous échangeons sur votre projet, vos besoins, vos contraintes et votre budget.",
-  },
-  {
-    number: "02",
-    title: "Visite & étude du projet",
-    description:
-      "Nous analysons l’existant, les transformations souhaitées et les différentes interventions nécessaires.",
-  },
-  {
-    number: "03",
-    title: "Proposition & organisation",
-    description:
-      "Nous définissons les prestations, le déroulement du chantier et l’organisation des différentes interventions.",
-  },
-  {
-    number: "04",
-    title: "Réalisation & suivi",
-    description:
-      "Les travaux sont réalisés avec un suivi du chantier jusqu’aux finitions.",
-  },
-];
+<section className={"renovation-method"} id={"methode"}><div className={"wrap renovation-method-inner"}>
+<h2>Votre rénovation, en 4 étapes.</h2>
+<ol className={"renovation-method-steps"}>
+<li><div><h3>Premier échange</h3><p>Nous faisons le point sur le logement, vos attentes, votre budget et le calendrier souhaité.</p></div></li>
+<li><div><h3>Visite technique</h3><p>Nous étudions les contraintes et identifions les travaux et les métiers nécessaires.</p></div></li>
+<li><div><h3>Conception et devis</h3><p>Nous définissons les solutions, les matériaux, les prestations et les modalités d’intervention avant votre accord.</p></div></li>
+<li><div><h3>Réalisation des travaux</h3><p>Les travaux convenus sont réalisés conformément au périmètre défini pour votre projet.</p></div></li>
+</ol>
+<a className={"button"} href={"/contact?projet=R%C3%A9novation%20int%C3%A9rieure"}>Présenter mon projet</a>
+</div></section>
 
-const featuredWorks = [
-  {
-    title: "Pose de parquet à Anglet",
-    description:
-      "Pose collée de parquet contrecollé dans un salon, un couloir et des chambres, avec plinthes et finitions.",
-    href: "/realisations/pose-parquet-contrecolle-anglet",
-    image:
-      "/projects/project-4-parquet-anglet/pose-parquet-contrecolle-anglet-salon.webp",
-    alt: "Parquet contrecollé posé dans un salon à Anglet",
-  },
-  {
-    title: "Pose de cuisine à Anglet",
-    description:
-      "Dépose de l’ancienne cuisine, préparation de la pièce et installation d’une cuisine IKEA en L, jusqu’aux finitions.",
-    href: "/realisations/pose-cuisine-ikea-anglet",
-    image: "/projects/project-1-cuisine/Cuisine_8.webp",
-    alt: "Cuisine blanche équipée posée par Kaza à Anglet",
-  },
-  {
-    title: "Agencement à Bayonne",
-    description:
-      "Aménagement en bois sur mesure autour d’un escalier : placards intégrés, marches et contremarches.",
-    href: "/realisations/amenagement-escalier-sur-mesure-bayonne",
-    image: "/projects/project-3-amenagement/Amenagement_7.webp",
-    alt: "Aménagement d’escalier sur mesure dans une maison à Bayonne",
-  },
-];
+<section className={"section wrap metier-faq"} id={"questions"}>
+<div><p className={"location"}><span></span> Préparer votre projet</p><h2>Vos questions sur la rénovation.</h2><p className={"metier-faq-intro"}>Nous intervenons à Anglet, Biarritz, Bayonne, Bidart, Bassussarry, Arcangues et dans les communes environnantes.</p><a className={"textlink"} href={"/faq"}>Toutes les questions fréquentes</a></div>
+<div className={"metier-questions"}>
+<details><summary>Puis-je rénover plusieurs pièces à la fois ?</summary><p>Oui. Nous étudions les rénovations qui associent plusieurs pièces et plusieurs métiers, notamment une cuisine, une salle de bains, des sols, des cloisons ou des finitions. Selon le projet, nous faisons appel à notre réseau d’artisans spécialisés. Le périmètre et les modalités d’intervention sont définis avant l’engagement.</p></details>
+<details><summary>Pouvez-vous accompagner la rénovation d’une salle de bains ?</summary><p>Oui, nous étudions votre projet de salle de bains, notamment l’aménagement, les équipements, la plomberie et les revêtements. Nous définissons les prestations et les artisans à mobiliser selon vos besoins.</p></details>
+<details><summary>Combien coûte une rénovation intérieure ?</summary><p>Le budget dépend de la surface, de l’état du logement, des travaux et des matériaux choisis. Un premier échange et, selon les besoins, une visite technique permettent d’établir une proposition adaptée. Vous pouvez nous contacter même si votre budget reste à définir.</p></details>
+<details><summary>Pouvez-vous intervenir dans une résidence secondaire ?</summary><p>Oui, dans notre zone d’intervention. Nous définissons ensemble les modalités d’accès, le calendrier et les prestations avant le début des travaux.</p></details>
+<details><summary>Dans quel ordre organiser mes travaux ?</summary><p>Il faut d’abord définir le projet, vérifier les contraintes techniques et anticiper les approvisionnements. Les interventions techniques, les cloisons et les finitions sont ensuite organisées selon les travaux retenus et les contraintes du logement.</p></details>
+</div></section>
 
-const faqItems = [
-  {
-    question:
-      "Quels types de projets de rénovation intérieure réalisez-vous ?",
-    answer:
-      "Kaza Intérieur peut intervenir sur la transformation des espaces, les cloisons et travaux de placo, les sols, l’agencement, la cuisine et les finitions, selon la nature du projet. Chaque demande est étudiée afin de définir les interventions réellement nécessaires.",
-  },
-  {
-    question:
-      "Pouvez-vous intervenir sur plusieurs pièces lors du même projet ?",
-    answer:
-      "Oui. Selon la nature et l’ampleur du projet, plusieurs espaces peuvent être intégrés dans une même étude et une même organisation de chantier.",
-  },
-  {
-    question: "Pouvez-vous coordonner plusieurs interventions ?",
-    answer:
-      "Kaza Intérieur réalise directement les travaux correspondant à ses métiers et peut s’entourer de professionnels partenaires lorsque des compétences complémentaires sont nécessaires. L’objectif est de penser les différentes interventions ensemble afin de faciliter l’organisation du chantier.",
-  },
-  {
-    question: "Réalisez-vous les travaux de plomberie et d’électricité ?",
-    answer:
-      "Ces interventions peuvent être nécessaires dans certains projets. Lorsqu’elles nécessitent un professionnel spécialisé, Kaza peut travailler avec des partenaires adaptés dans le cadre de l’organisation du projet.",
-  },
-  {
-    question: "Intervenez-vous dans les appartements et les maisons ?",
-    answer:
-      "Oui. Les projets peuvent concerner un appartement comme une maison, après étude de l’existant et des contraintes du logement.",
-  },
-  {
-    question: "Dans quelles villes intervenez-vous ?",
-    answer:
-      "Kaza Intérieur intervient principalement à Anglet, Biarritz, Bayonne et dans les communes environnantes sur la Côte basque.",
-  },
-];
-
-const structuredData = {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Service",
-      "@id": `${pageUrl}#service`,
-      name: "Rénovation intérieure à Anglet, Biarritz et Bayonne",
-      serviceType: "Rénovation intérieure",
-      description:
-        "Accompagnement de projets de rénovation intérieure à Anglet, Biarritz et Bayonne : cloisons, sols, agencement, cuisine et finitions.",
-      url: pageUrl,
-      provider: { "@id": `${SITE_URL}/#business` },
-      areaServed: [
-        { "@type": "City", name: "Anglet" },
-        { "@type": "City", name: "Biarritz" },
-        { "@type": "City", name: "Bayonne" },
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Prestations de rénovation intérieure",
-        itemListElement: [
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Cloisons et transformation des espaces",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Parquet et revêtements de sol",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Agencement et menuiserie intérieure",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: { "@type": "Service", name: "Pose de cuisine" },
-          },
-        ],
-      },
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": `${pageUrl}#breadcrumb`,
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Accueil", item: SITE_URL },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Services",
-          item: `${SITE_URL}/services`,
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Rénovation intérieure",
-          item: pageUrl,
-        },
-      ],
-    },
-    {
-      "@type": "FAQPage",
-      "@id": `${pageUrl}#faq`,
-      mainEntity: faqItems.map((item) => ({
-        "@type": "Question",
-        name: item.question,
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: item.answer,
-        },
-      })),
-    },
-  ],
-};
-
-export default function RenovationInterieurePage() {
-  return (
-    <div className="bg-white">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
-        }}
-      />
-
-      <section className="container-site grid items-center gap-12 py-16 lg:grid-cols-2 lg:gap-16 lg:py-24">
-        <div>
-          <p className="text-sm font-semibold tracking-widest text-accent uppercase">
-            Rénovation intérieure
-          </p>
-          <h1 className="heading-h1 mt-3">
-            Rénovation intérieure à Anglet, Biarritz et Bayonne
-          </h1>
-          <p className="body-text mt-6 max-w-2xl text-gray-600">
-            Vous souhaitez rénover un appartement, une maison ou transformer
-            plusieurs pièces ?
-          </p>
-          <p className="body-text mt-4 max-w-2xl text-gray-600">
-            Kaza Intérieur vous accompagne dans votre projet de rénovation sur
-            la Côte basque, de l’étude des travaux jusqu’aux finitions.
-          </p>
-          <div className="mt-8 flex flex-wrap gap-4">
-            <Link
-              href="/contact"
-              className="btn-cta bg-accent px-7 py-3.5 text-sm font-bold tracking-wider text-white"
-            >
-              Parler de mon projet
-            </Link>
-            <a
-              href="tel:0620400372"
-              className="btn-outline px-7 py-3.5 text-sm font-bold tracking-wider"
-            >
-              06 20 40 03 72
-            </a>
-          </div>
-        </div>
-
-        <div className="relative aspect-[4/3] overflow-hidden rounded-lg">
-          <Image
-            src="/services/service-renovation.webp"
-            alt="Chantier de rénovation intérieure avec pose de cloison"
-            fill
-            preload
-            sizes="(max-width: 1024px) 100vw, 50vw"
-            className="object-cover"
-          />
-        </div>
-      </section>
-
-      <section className="border-y border-gray-100 bg-secondary">
-        <div className="container-site grid grid-cols-1 gap-6 py-8 text-center sm:grid-cols-2 lg:grid-cols-4">
-          {[
-            "Étude du projet",
-            "Cloisons, sols et agencement",
-            "Organisation des interventions",
-            "RC Pro & décennale à jour",
-          ].map((item) => (
-            <p key={item} className="text-sm font-semibold text-primary">
-              {item}
-            </p>
-          ))}
-        </div>
-      </section>
-
-      <section className="container-site section-pad">
-        <div className="mx-auto max-w-3xl text-center">
-          <p className="text-xs font-semibold tracking-[0.22em] text-accent uppercase">
-            Votre projet
-          </p>
-          <h2 className="heading-h2 mt-3">
-            Transformez votre intérieur selon vos besoins
-          </h2>
-          <p className="body-text mt-5 text-gray-600">
-            Rénover un intérieur implique souvent plusieurs interventions :
-            modifier la distribution d’une pièce, reprendre les sols, créer de
-            nouveaux aménagements ou encore préparer les espaces avant les
-            finitions.
-          </p>
-          <p className="body-text mt-4 text-gray-600">
-            Kaza Intérieur étudie votre projet dans son ensemble afin de
-            proposer une organisation cohérente des travaux et des différentes
-            interventions.
-          </p>
-        </div>
-        <ul className="mx-auto mt-12 grid max-w-4xl gap-3 sm:grid-cols-2">
-          {situations.map((item) => (
-            <li
-              key={item}
-              className="border-l-2 border-accent pl-4 text-left text-sm font-semibold text-primary"
-            >
-              {item}
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section className="section-pad bg-secondary">
-        <div className="container-site">
-          <div className="mx-auto max-w-3xl text-center">
-            <p className="text-xs font-semibold tracking-[0.22em] text-accent uppercase">
-              Les prestations
-            </p>
-            <h2 className="heading-h2 mt-3">
-              Les travaux que nous pouvons intégrer à votre projet
-            </h2>
-          </div>
-          <div className="mt-12 grid gap-6 sm:grid-cols-2">
-            {workFamilies.map((item) => (
-              <article
-                key={item.title}
-                className={`rounded-lg bg-white p-8 ${
-                  item.title === "Finitions & travaux complémentaires"
-                    ? "sm:col-span-2"
-                    : ""
-                }`}
-              >
-                <h3 className="text-xl font-bold text-primary">{item.title}</h3>
-                <p className="body-text mt-4 max-w-3xl text-gray-600">
-                  {item.description}
-                </p>
-                {item.href && item.linkLabel && (
-                  <Link
-                    href={item.href}
-                    className="mt-5 inline-block text-sm font-bold text-accent transition-colors hover:text-primary"
-                  >
-                    {item.linkLabel} →
-                  </Link>
-                )}
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section-pad bg-primary text-white">
-        <div className="container-site mx-auto max-w-3xl">
-          <p className="text-xs font-semibold tracking-[0.22em] text-accent uppercase">
-            Organisation du chantier
-          </p>
-          <h2 className="mt-3 text-3xl font-bold">
-            Un projet, plusieurs interventions
-          </h2>
-          <p className="body-text mt-5 !text-white">
-            Une rénovation intérieure nécessite souvent de faire intervenir
-            plusieurs compétences dans un ordre précis.
-          </p>
-          <p className="body-text mt-4 !text-white">
-            Kaza Intérieur prend directement en charge ses métiers et peut
-            s’entourer de professionnels partenaires lorsque le projet
-            nécessite des compétences complémentaires.
-          </p>
-          <p className="body-text mt-4 !text-white">
-            L’objectif est de penser les différentes interventions dans leur
-            ensemble afin de faciliter l’organisation du chantier et d’assurer
-            la cohérence du projet.
-          </p>
-        </div>
-      </section>
-
-      <section className="container-site section-pad">
-        <div className="mx-auto max-w-3xl text-center">
-          <p className="text-xs font-semibold tracking-[0.22em] text-accent uppercase">
-            Le déroulement
-          </p>
-          <h2 className="heading-h2 mt-3">
-            Votre projet, de l’étude à la réalisation
-          </h2>
-        </div>
-        <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-          {steps.map((step) => (
-            <article key={step.number} className="border-t-2 border-accent pt-6">
-              <span className="text-sm font-bold text-accent">{step.number}</span>
-              <h3 className="mt-3 text-lg font-bold text-primary">{step.title}</h3>
-              <p className="mt-3 text-sm leading-6 text-gray-600">
-                {step.description}
-              </p>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section className="section-pad bg-secondary">
-        <div className="container-site">
-          <div className="mx-auto max-w-3xl text-center">
-            <p className="text-xs font-semibold tracking-[0.22em] text-accent uppercase">
-              Projets réalisés
-            </p>
-            <h2 className="heading-h2 mt-3">Quelques réalisations</h2>
-            <p className="body-text mt-5 text-gray-600">
-              Quelques projets de parquet, de cuisine et d’agencement réalisés
-              sur la Côte basque. Ils illustrent des compétences pouvant
-              s’intégrer à un projet de rénovation intérieure.
-            </p>
-          </div>
-
-          <div className="mt-12 grid gap-8 md:grid-cols-3">
-            {featuredWorks.map((project) => (
-              <article key={project.href}>
-                <div className="relative aspect-[4/3] overflow-hidden rounded-lg bg-gray-200">
-                  <Image
-                    src={project.image}
-                    alt={project.alt}
-                    fill
-                    sizes="(max-width: 768px) 100vw, 33vw"
-                    className="object-cover"
-                  />
-                </div>
-                <h3 className="mt-5 text-xl font-bold text-primary">
-                  {project.title}
-                </h3>
-                <p className="body-text mt-3 text-gray-600">
-                  {project.description}
-                </p>
-                <Link
-                  href={project.href}
-                  className="mt-4 inline-block text-sm font-bold text-accent transition-colors hover:text-primary"
-                >
-                  Voir cette réalisation →
-                </Link>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="container-site section-pad grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
-        <div>
-          <p className="text-xs font-semibold tracking-[0.22em] text-accent uppercase">
-            Zone d’intervention
-          </p>
-          <h2 className="heading-h2 mt-3">
-            Rénovation intérieure sur la Côte basque
-          </h2>
-          <p className="body-text mt-5 text-gray-600">
-            Kaza Intérieur intervient principalement à Anglet, Biarritz,
-            Bayonne et dans les communes environnantes pour vos projets de
-            rénovation et d’aménagement intérieur.
-          </p>
-          <p className="body-text mt-4 text-gray-600">
-            Chaque projet commence par une étude de l’existant afin
-            d’identifier les travaux nécessaires, les contraintes du logement
-            et l’organisation adaptée au chantier.
-          </p>
-        </div>
-        <div>
-          <p className="text-xs font-semibold tracking-[0.22em] text-accent uppercase">
-            Questions fréquentes
-          </p>
-          <div className="mt-5 divide-y divide-gray-200 border-y border-gray-200">
-            {faqItems.map((item) => (
-              <details key={item.question} className="group py-5">
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-6 font-semibold text-primary">
-                  {item.question}
-                  <span className="text-xl text-accent transition-transform group-open:rotate-45">
-                    +
-                  </span>
-                </summary>
-                <p className="mt-4 pr-10 text-sm leading-7 text-gray-600">
-                  {item.answer}
-                </p>
-              </details>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="bg-accent text-white">
-        <div className="container-site py-14 text-center lg:py-16">
-          <h2 className="text-3xl font-bold">
-            Vous avez un projet de rénovation ?
-          </h2>
-          <p className="mx-auto mt-4 max-w-2xl leading-7 text-white/90">
-            Parlons de votre projet et des transformations que vous souhaitez
-            apporter à votre intérieur.
-          </p>
-          <Link
-            href="/contact"
-            className="mt-7 inline-block bg-white px-8 py-3.5 text-sm font-bold tracking-wider text-primary transition-colors hover:bg-secondary"
-          >
-            Parler de mon projet
-          </Link>
-        </div>
-      </section>
-    </div>
-  );
-}
+<section className={"metier-contact"}><div className={"wrap metier-contact-grid"}>
+<div><h2>Parlons de votre projet de rénovation.</h2><p>Indiquez-nous la commune, le type de logement et les travaux que vous envisagez. Nous pourrons préparer un premier échange, même si votre projet n’est pas encore entièrement défini.</p></div>
+<div className={"metier-contact-actions"}><a className={"button"} href={"/contact?projet=R%C3%A9novation%20int%C3%A9rieure"}>Échanger sur mon projet</a><a className={"textlink"} href={"tel:+33620400372"}>06 20 40 03 72</a></div>
+</div></section>
+</RefonteShell>;}

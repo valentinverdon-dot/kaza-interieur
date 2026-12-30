@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import {
   SITE_URL,
+  INDEXABLE,
   SOCIAL_IMAGE_ALT,
   SOCIAL_IMAGE_URL,
 } from "@/lib/site-config";
@@ -26,7 +27,7 @@ export function createPageMetadata({
   image,
 }: PageMetadataOptions): Metadata {
   const url = path === "/" ? SITE_URL : `${SITE_URL}${path}`;
-  const socialTitle = path === "/" ? title : `${title} | Kaza`;
+  const socialTitle = title.endsWith(" | Kaza") ? title : `${title} | Kaza`;
   const socialImage = {
     url: image?.url ?? SOCIAL_IMAGE_URL,
     width: image?.width ?? 1200,
@@ -35,17 +36,12 @@ export function createPageMetadata({
   };
 
   return {
-    title,
+    title: path === "/" ? { absolute: socialTitle } : title,
     description,
     alternates: {
-      canonical: path,
+      canonical: url,
     },
-    robots: index
-      ? undefined
-      : {
-          index: false,
-          follow: true,
-        },
+    robots: { index: INDEXABLE && index, follow: INDEXABLE },
     openGraph: {
       title: socialTitle,
       description,

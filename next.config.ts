@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    return [{ source: "/services/pose-cuisine", destination: "/services/cuisines", statusCode: 301 }];
+  },
   async headers() {
     return [
       {

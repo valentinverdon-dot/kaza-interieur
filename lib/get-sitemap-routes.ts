@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { SITE_URL } from "@/lib/site-config";
+import { SITE_URL, INDEXABLE } from "@/lib/site-config";
 
 const projectImages = [
   ...Array.from(
@@ -26,65 +26,27 @@ const projectImages = [
 const routes: MetadataRoute.Sitemap = [
   {
     url: SITE_URL,
-    lastModified: "2026-09-26",
-    images: [`${SITE_URL}/hero.webp`],
+    lastModified: "2026-12-30",
   },
   {
     url: `${SITE_URL}/services`,
-    lastModified: "2026-09-26",
-    images: [
-      `${SITE_URL}/services/service-renovation.webp`,
-      `${SITE_URL}/services/service-amenagement.webp`,
-      `${SITE_URL}/services/service-parquet.webp`,
-      `${SITE_URL}/services/service-cuisine.webp`,
-    ],
+    lastModified: "2026-12-30",
   },
   {
     url: `${SITE_URL}/services/renovation-interieure`,
-    lastModified: "2026-09-26",
-    images: [
-      `${SITE_URL}/services/service-renovation.webp`,
-      `${SITE_URL}/projects/project-4-parquet-anglet/pose-parquet-contrecolle-anglet-salon.webp`,
-      `${SITE_URL}/projects/project-1-cuisine/Cuisine_8.webp`,
-      `${SITE_URL}/projects/project-3-amenagement/Amenagement_7.webp`,
-    ],
+    lastModified: "2026-12-30",
   },
   {
     url: `${SITE_URL}/services/pose-parquet`,
-    lastModified: "2026-09-22",
-    images: [
-      `${SITE_URL}/services/service-parquet.webp`,
-      `${SITE_URL}/projects/project-4-parquet-anglet/pose-parquet-contrecolle-anglet-salon.webp`,
-      `${SITE_URL}/projects/project-4-parquet-anglet/pose-parquet-contrecolle-anglet-couloir.webp`,
-      `${SITE_URL}/projects/project-4-parquet-anglet/pose-parquet-contrecolle-anglet-chambre.webp`,
-      `${SITE_URL}/projects/project-5-parquet-massif-biarritz/pose-parquet-massif-colle-biarritz-en-cours.webp`,
-      `${SITE_URL}/projects/project-5-parquet-massif-biarritz/pose-parquet-massif-colle-biarritz-chambre.webp`,
-    ],
+    lastModified: "2026-12-30",
   },
   {
-    url: `${SITE_URL}/services/pose-cuisine`,
-    lastModified: "2026-09-22",
-    images: [
-      `${SITE_URL}/services/service-cuisine.webp`,
-      `${SITE_URL}/projects/project-1-cuisine/Cuisine_2.webp`,
-      `${SITE_URL}/projects/project-1-cuisine/Cuisine_3.webp`,
-      `${SITE_URL}/projects/project-1-cuisine/Cuisine_5.webp`,
-      `${SITE_URL}/projects/project-1-cuisine/Cuisine_7.webp`,
-      `${SITE_URL}/projects/project-1-cuisine/Cuisine_8.webp`,
-      `${SITE_URL}/projects/cuisine-noire-anglet/pose-cuisine-ixina-anglet.webp`,
-      `${SITE_URL}/projects/cuisine-noire-anglet/cuisine-noire-bois-ilot-anglet.webp`,
-      `${SITE_URL}/projects/cuisine-noire-anglet/installation-cuisine-equipee-anglet.webp`,
-    ],
+    url: `${SITE_URL}/services/cuisines`,
+    lastModified: "2026-12-30",
   },
   {
     url: `${SITE_URL}/services/amenagement-interieur`,
-    lastModified: "2026-09-22",
-    images: [
-      `${SITE_URL}/services/service-amenagement.webp`,
-      `${SITE_URL}/projects/project-3-amenagement/Amenagement_7.webp`,
-      `${SITE_URL}/projects/project-3-amenagement/Amenagement_6.webp`,
-      `${SITE_URL}/projects/project-3-amenagement/Amenagement_5.webp`,
-    ],
+    lastModified: "2026-12-30",
   },
   {
     url: `${SITE_URL}/realisations`,
@@ -139,13 +101,13 @@ const routes: MetadataRoute.Sitemap = [
   },
   {
     url: `${SITE_URL}/a-propos`,
-    lastModified: "2026-08-28",
-    images: [`${SITE_URL}/about/valentin_verdon.webp`],
+    lastModified: "2026-12-30",
   },
-  { url: `${SITE_URL}/faq`, lastModified: "2026-08-28" },
-  { url: `${SITE_URL}/contact`, lastModified: "2026-08-28" },
+  { url: `${SITE_URL}/faq`, lastModified: "2026-12-30" },
+  { url: `${SITE_URL}/professionnels`, lastModified: "2026-12-30" },
+  { url: `${SITE_URL}/contact`, lastModified: "2026-12-30" },
 ];
 
 export function getSitemapEntries(): MetadataRoute.Sitemap {
-  return routes;
+  return INDEXABLE ? routes : [];
 }

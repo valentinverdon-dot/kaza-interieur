@@ -1,61 +1,44 @@
-import Link from "next/link";
-import ProjectCuisine from "@/components/ProjectCuisine";
-import ProjectParquet from "@/components/ProjectParquet";
-import ProjectAmenagement from "@/components/ProjectAmenagement";
-import FadeIn from "@/components/FadeIn";
+import RefonteShell from "@/components/RefonteShell";
 import { createPageMetadata } from "@/lib/metadata";
+export const metadata = createPageMetadata({title: "Réalisations de cuisines, agencements et sols au Pays basque", description: "Découvrez les réalisations de Kaza Intérieur : installations de cuisines, agencements et pose de parquets à Anglet, Biarritz et Bayonne.", path: "/realisations", });
+export default function Page(){return <RefonteShell className={"metier-page portfolio-page"}><script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.kaza-interieur.fr/"}, {"@type": "ListItem", "position": 2, "name": "Réalisations", "item": "https://www.kaza-interieur.fr/realisations"}]}).replace(/</g,"\\u003c")}} /><div className={"wrap"}><nav className={"crumbs"} aria-label={"Fil d’Ariane"}><a href={"/"}>Accueil</a><span aria-hidden={"true"}>/</span><span aria-current={"page"}>Réalisations</span></nav></div>
 
-export const metadata = createPageMetadata({
-  title: "Réalisations de rénovation et d’aménagement intérieur",
-  description:
-    "Découvrez les projets de rénovation et d’aménagement intérieur réalisés par Kaza Intérieur sur la Côte basque.",
-  path: "/realisations",
-});
+<section className={"wrap portfolio-intro"}>
+<div className={"metier-copy"}><p className={"location"}><span></span> Anglet · Côte basque</p><h1>Nos réalisations au Pays basque</h1></div>
+<div><p className={"portfolio-lead"}>Découvrez une sélection de nos projets de cuisines, d’agencement intérieur et de sols à Anglet, Biarritz et Bayonne.</p></div>
+</section>
+<section className={"wrap portfolio-gallery"} id={"projets"} aria-label={"Sélection de chantiers"}>
+<div className={"portfolio-toolbar"}>
+<div className={"portfolio-filters"} role={"group"} aria-label={"Filtrer les réalisations"} hidden={true}>
+<button type={"button"} aria-pressed={"true"} data-filter={"all"}>Tous les projets</button>
+<button type={"button"} aria-pressed={"false"} data-filter={"cuisines"}>Cuisines</button>
+<button type={"button"} aria-pressed={"false"} data-filter={"agencement"}>Agencement</button>
+<button type={"button"} aria-pressed={"false"} data-filter={"sols"}>Sols et parquets</button>
+</div><p className={"portfolio-count"} aria-live={"polite"}></p>
+</div>
 
-export default function RealisationsPage() {
-  return (
-    <>
-      <section className="section-pad bg-white !pb-0">
-        <div className="container-site">
-          <FadeIn>
-            <h1 className="heading-h1 mb-6 text-center">Nos réalisations</h1>
-            <p className="body-text mx-auto max-w-2xl text-center text-gray-600">
-              Découvrez quelques-uns de mes projets de cuisine, de parquet et
-              d&apos;aménagement intérieur réalisés à Anglet, Biarritz, Bayonne
-              et dans les communes alentour.
-            </p>
-          </FadeIn>
-        </div>
-      </section>
+<div className={"portfolio-grid portfolio-visual-grid"}>
+<article className={"portfolio-card"} id={"cuisine-ikea"} data-category={"cuisines"}>
+<div className={"portfolio-photo"}><div className={"portfolio-placeholder"}><span>Photo à venir</span></div></div>
+<div className={"portfolio-caption"}><p className={"portfolio-meta"}>Anglet <span aria-hidden={"true"}>·</span> Installation de cuisine</p><h2><a href={"/realisations/pose-cuisine-ikea-anglet"}>Installation d’une cuisine IKEA</a></h2><a className={"textlink"} href={"/services/cuisines"}>Découvrir nos cuisines</a></div>
+<a href={"/realisations/pose-cuisine-ikea-anglet"} className={"textlink"}>Découvrir le projet</a></article>
+<article className={"portfolio-card"} id={"cuisine-ixina"} data-category={"cuisines"}>
+<div className={"portfolio-photo"}><div className={"portfolio-placeholder"}><span>Photo à venir</span></div></div>
+<div className={"portfolio-caption"}><p className={"portfolio-meta"}>Anglet <span aria-hidden={"true"}>·</span> Installation de cuisine</p><h2><a href={"/realisations/pose-cuisine-ixina-anglet"}>Installation d’une cuisine Ixina</a></h2><a className={"textlink"} href={"/services/cuisines"}>Découvrir nos cuisines</a></div>
+<a href={"/realisations/pose-cuisine-ixina-anglet"} className={"textlink"}>Découvrir le projet</a></article>
+<article className={"portfolio-card"} id={"escalier-bayonne"} data-category={"agencement"}>
+<div className={"portfolio-photo"}><div className={"portfolio-placeholder"}><span>Photo à venir</span></div></div>
+<div className={"portfolio-caption"}><p className={"portfolio-meta"}>Bayonne <span aria-hidden={"true"}>·</span> Agencement intérieur</p><h2><a href={"/realisations/amenagement-escalier-sur-mesure-bayonne"}>Aménagement d’un escalier</a></h2><a className={"textlink"} href={"/services/amenagement-interieur"}>Découvrir nos agencements</a></div>
+<a href={"/realisations/amenagement-escalier-sur-mesure-bayonne"} className={"textlink"}>Découvrir le projet</a></article>
+<article className={"portfolio-card"} id={"parquet-biarritz"} data-category={"sols"}>
+<div className={"portfolio-photo"}><div className={"portfolio-placeholder"}><span>Photo à venir</span></div></div>
+<div className={"portfolio-caption"}><p className={"portfolio-meta"}>Biarritz <span aria-hidden={"true"}>·</span> Parquets et revêtements de sol</p><h2><a href={"/realisations/pose-parquet-massif-biarritz"}>Pose de parquet massif</a></h2><a className={"textlink"} href={"/services/pose-parquet"}>Découvrir nos sols</a></div>
+<a href={"/realisations/pose-parquet-massif-biarritz"} className={"textlink"}>Découvrir le projet</a></article>
+<article className={"portfolio-card"} id={"parquet-anglet"} data-category={"sols"}>
+<div className={"portfolio-photo"}><div className={"portfolio-placeholder"}><span>Photo à venir</span></div></div>
+<div className={"portfolio-caption"}><p className={"portfolio-meta"}>Anglet <span aria-hidden={"true"}>·</span> Parquets et revêtements de sol</p><h2><a href={"/realisations/pose-parquet-contrecolle-anglet"}>Pose de parquet</a></h2><a className={"textlink"} href={"/services/pose-parquet"}>Découvrir nos sols</a></div>
+<a href={"/realisations/pose-parquet-contrecolle-anglet"} className={"textlink"}>Découvrir le projet</a></article>
+</div></section>
 
-      <ProjectCuisine />
-      <ProjectParquet />
-      <ProjectAmenagement />
-
-      <section className="bg-secondary py-[60px]">
-        <div className="container-site text-center">
-          <FadeIn>
-            <h2 className="heading-h2 mb-0">Un projet similaire en tête ?</h2>
-            <p className="body-text mx-auto mt-4 max-w-2xl text-gray-600">
-              Vous avez un projet d&apos;aménagement ? Parlons-en ensemble.
-            </p>
-            <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
-              <Link
-                href="/contact"
-                className="btn-cta inline-block bg-accent px-8 py-3.5 text-sm font-bold tracking-wider text-white"
-              >
-                DEMANDER UN DEVIS
-              </Link>
-              <a
-                href="tel:0620400372"
-                className="btn-outline inline-block px-8 py-3.5 text-sm font-bold tracking-wider"
-              >
-                APPELEZ-MOI
-              </a>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
-    </>
-  );
-}
+<section className={"metier-contact"}><div className={"wrap metier-contact-grid"}><div><h2>Et si le prochain projet était le vôtre ?</h2><p>Parlez-nous de votre logement et des espaces que vous souhaitez transformer.</p></div><div className={"metier-contact-actions"}><a className={"button"} href={"/contact"}>Parlons de votre projet</a><a className={"textlink"} href={"tel:+33620400372"}>06 20 40 03 72</a></div></div></section>
+</RefonteShell>;}

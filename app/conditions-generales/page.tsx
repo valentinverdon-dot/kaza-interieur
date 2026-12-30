@@ -1,3 +1,4 @@
+import RefonteShell from "@/components/RefonteShell";
 import { createPageMetadata } from "@/lib/metadata";
 
 export const metadata = createPageMetadata({
@@ -309,7 +310,7 @@ const articles: Article[] = [
   },
 ];
 
-export default function ConditionsGeneralesPage() {
+function ConditionsGeneralesPage() {
   return (
     <div className="bg-white">
       <article className="mx-auto max-w-[880px] px-4 py-[60px] sm:px-6 lg:py-[80px]">
@@ -373,3 +374,5 @@ export default function ConditionsGeneralesPage() {
     </div>
   );
 }
+
+export default function Page() { return <RefonteShell className="metier-page legacy-page"><ConditionsGeneralesPage /></RefonteShell>; }

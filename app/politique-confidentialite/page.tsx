@@ -1,3 +1,4 @@
+import RefonteShell from "@/components/RefonteShell";
 import { createPageMetadata } from "@/lib/metadata";
 
 export const metadata = createPageMetadata({
@@ -8,7 +9,7 @@ export const metadata = createPageMetadata({
   index: false,
 });
 
-export default function PolitiqueConfidentialitePage() {
+function PolitiqueConfidentialitePage() {
   return (
     <div className="bg-white">
       <article className="mx-auto max-w-[800px] px-4 py-[60px] sm:px-6">
@@ -40,14 +41,12 @@ export default function PolitiqueConfidentialitePage() {
             Données collectées
           </h2>
           <p className="text-base leading-[1.7] text-[#333]">
-            Ce site collecte uniquement les données que vous transmettez
+            Pour traiter vos demandes, ce site collecte les données que vous transmettez
             volontairement via le formulaire de contact : nom, adresse email,
-            numéro de téléphone (facultatif) et contenu de votre message.
+            numéro de téléphone (facultatif), profil, type de projet, commune, budget estimé, calendrier, organisation et contenu de votre message, selon les champs renseignés.
           </p>
           <p className="mt-4 text-base leading-[1.7] text-[#333]">
-            Aucune donnée n&apos;est collectée à votre insu. Ce site n&apos;utilise
-            aucun outil de mesure d&apos;audience ni aucun cookie de suivi
-            publicitaire.
+            Les outils facultatifs de mesure d&apos;audience et de suivi des campagnes Google Ads ne sont chargés qu&apos;après acceptation de vos préférences de confidentialité.
           </p>
         </section>
 
@@ -91,8 +90,7 @@ export default function PolitiqueConfidentialitePage() {
           </h2>
           <p className="text-base leading-[1.7] text-[#333]">
             Vos données ne sont ni vendues, ni cédées, ni transmises à des tiers
-            à des fins commerciales. Elles sont uniquement traitées par Valentin
-            Verdon.
+            à des fins commerciales. Elles sont traitées pour Kaza Intérieur par Valentin Verdon et, pour les besoins techniques du service, par les prestataires d&apos;hébergement et d&apos;envoi des emails (Vercel et Resend).
           </p>
         </section>
 
@@ -135,9 +133,7 @@ export default function PolitiqueConfidentialitePage() {
             Cookies
           </h2>
           <p className="text-base leading-[1.7] text-[#333]">
-            Ce site n&apos;utilise pas de cookies de suivi, d&apos;analyse ou de
-            publicité. Seuls des cookies techniques strictement nécessaires au
-            fonctionnement du site peuvent être déposés.
+            Les outils facultatifs de mesure et de suivi publicitaire ne sont activés qu&apos;après votre choix. Vous pouvez refuser ou modifier votre choix à tout moment via « Gestion des cookies ». Votre préférence est conservée localement dans votre navigateur.
           </p>
         </section>
 
@@ -155,3 +151,5 @@ export default function PolitiqueConfidentialitePage() {
     </div>
   );
 }
+
+export default function Page() { return <RefonteShell className="metier-page legacy-page"><PolitiqueConfidentialitePage /></RefonteShell>; }

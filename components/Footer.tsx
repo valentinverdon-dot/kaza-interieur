@@ -39,7 +39,7 @@ const chezKazaLinks = [
   { href: "/services/renovation-interieure", label: "Rénovation intérieure" },
   { href: "/services/amenagement-interieur", label: "Aménagement intérieur" },
   { href: "/services/pose-parquet", label: "Pose de parquet" },
-  { href: "/services/pose-cuisine", label: "Pose de cuisine" },
+  { href: "/services/cuisines", label: "Pose de cuisine" },
   { href: "/a-propos", label: "À propos" },
   { href: "/faq", label: "FAQ" },
   { href: "/contact", label: "Contact" },

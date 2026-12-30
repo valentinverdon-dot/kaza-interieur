@@ -8,7 +8,14 @@ const budgets=["À définir ensemble","Moins de 5 000 €","5 000 à 10 000 €"
 export default function RefonteContactForm(){
  const [profile,setProfile]=useState("Particulier"),[project,setProject]=useState(""),[status,setStatus]=useState("idle");
  const isPro=profile==="Professionnel", isCollab=isPro&&project==="Collaboration professionnelle";
- useEffect(()=>{const p=new URLSearchParams(location.search).get("projet");if(p&&projects.includes(p)){setProject(p);if(p==="Collaboration professionnelle")setProfile("Professionnel");}},[]);
+ useEffect(()=>{
+  // Read the browser query after hydration without a synchronous effect render.
+  const frame=requestAnimationFrame(()=>{
+   const p=new URLSearchParams(location.search).get("projet");
+   if(p&&projects.includes(p)){setProject(p);if(p==="Collaboration professionnelle")setProfile("Professionnel");}
+  });
+  return ()=>cancelAnimationFrame(frame);
+ },[]);
  async function submit(e:FormEvent<HTMLFormElement>){
   e.preventDefault();if(status==="sending")return;
   const form=e.currentTarget,d=new FormData(form),value=(key:string)=>String(d.get(key)??"").trim();

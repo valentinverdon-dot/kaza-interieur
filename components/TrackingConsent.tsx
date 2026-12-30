@@ -14,7 +14,14 @@ export function trackLead(){
 }
 export default function TrackingConsent({enabled}:{enabled:boolean}){
  const [choice,setChoice]=useState<Choice|null>(null),[ready,setReady]=useState(false),[editing,setEditing]=useState(false);
- useEffect(()=>{try{const c=localStorage.getItem(KEY);if(c==="yes"||c==="no")setChoice(c);}catch{}setReady(true);},[]);
+ useEffect(()=>{
+  // Storage is browser-only; defer until hydration and cancel on unmount.
+  const frame=requestAnimationFrame(()=>{
+   try{const c=localStorage.getItem(KEY);if(c==="yes"||c==="no")setChoice(c);}catch{}
+   setReady(true);
+  });
+  return ()=>cancelAnimationFrame(frame);
+ },[]);
  if(!enabled||!ready)return null;
  function choose(c:Choice){
   try{localStorage.setItem(KEY,c);}catch{}

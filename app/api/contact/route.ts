@@ -75,7 +75,20 @@ export async function POST(request: Request) {
     const requestOrigin = new URL(request.url).origin;
     const productionOrigin = new URL(SITE_URL).origin;
 
-    if (origin && origin !== requestOrigin && origin !== productionOrigin) {
+    // Next.js can normalize request.url behind a reverse proxy. Compare the
+    // browser's Origin to the actual HTTP Host as well, never to an arbitrary
+    // client-supplied forwarding header.
+    let sameHost = false;
+    if (origin) {
+      try {
+        const parsed = new URL(origin);
+        sameHost = ["http:", "https:"].includes(parsed.protocol) &&
+          parsed.host === request.headers.get("host");
+      } catch {
+        return NextResponse.json({ error: "Origine invalide" }, { status: 403 });
+      }
+    }
+    if (origin && origin !== requestOrigin && origin !== productionOrigin && !sameHost) {
       return NextResponse.json({ error: "Origine invalide" }, { status: 403 });
     }
 
@@ -92,22 +105,17 @@ export async function POST(request: Request) {
       );
     }
 
-    const apiKey = process.env.RESEND_API_KEY;
-    if (!apiKey) {
-      console.error("RESEND_API_KEY manquante");
-      return NextResponse.json(
-        { error: "Service temporairement indisponible" },
-        { status: 503 }
-      );
-    }
-
-    const resend = new Resend(apiKey);
     const contentLength = Number(request.headers.get("content-length") ?? 0);
     if (contentLength > 20_000) {
       return NextResponse.json({ error: "Requête trop volumineuse" }, { status: 413 });
     }
 
-    const body: unknown = await request.json();
+    let body: unknown;
+    try {
+      body = await request.json();
+    } catch {
+      return NextResponse.json({ error: "Requête invalide" }, { status: 400 });
+    }
     if (!body || typeof body !== "object") {
       return NextResponse.json({ error: "Requête invalide" }, { status: 400 });
     }
@@ -137,6 +145,17 @@ export async function POST(request: Request) {
         { status: 400 }
       );
     }
+
+    const apiKey = process.env.RESEND_API_KEY;
+    if (!apiKey) {
+      console.error("RESEND_API_KEY manquante");
+      return NextResponse.json(
+        { error: "Service temporairement indisponible" },
+        { status: 503 }
+      );
+    }
+
+    const resend = new Resend(apiKey);
 
     const safeName = escapeHtml(name);
     const safeEmail = escapeHtml(email);

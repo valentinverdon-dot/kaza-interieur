@@ -7,10 +7,24 @@ const ADS_CONVERSION="AW-18494243436/F9ULCNPk-5AdEOyE3_JE";
 const GA_ID=process.env.NEXT_PUBLIC_GA4_ID;
 const KEY="kaza-tracking-consent";
 type Choice="yes"|"no";
+function consentedGtag(){
+ try{
+  if(localStorage.getItem(KEY)==="yes" && typeof window.gtag==="function")return window.gtag;
+ }catch{}
+ return undefined;
+}
 export function trackLead(){
- try{if(localStorage.getItem(KEY)!=="yes"||typeof window.gtag!=="function")return;}catch{return;}
- window.gtag("event","conversion",{send_to:ADS_CONVERSION,value:1.0,currency:"EUR"});
- if(GA_ID)window.gtag("event","generate_lead",{send_to:GA_ID});
+ const gtag=consentedGtag();
+ if(!gtag)return;
+ gtag("event","conversion",{send_to:ADS_CONVERSION,value:1.0,currency:"EUR"});
+ if(GA_ID)gtag("event","generate_lead",{send_to:GA_ID});
+}
+export function trackContactClick(method:"phone"|"email"){
+ const gtag=consentedGtag();
+ if(!GA_ID||!gtag)return;
+ // A contact click is an intention, not a confirmed lead. Never send the
+ // phone number, email address, or form details to analytics.
+ gtag("event",method==="phone"?"click_to_call":"click_to_email",{send_to:GA_ID});
 }
 export default function TrackingConsent({enabled}:{enabled:boolean}){
  const [choice,setChoice]=useState<Choice|null>(null),[ready,setReady]=useState(false),[editing,setEditing]=useState(false);
@@ -22,6 +36,17 @@ export default function TrackingConsent({enabled}:{enabled:boolean}){
   });
   return ()=>cancelAnimationFrame(frame);
  },[]);
+ useEffect(()=>{
+  if(!enabled||choice!=="yes"||!GA_ID)return;
+  function onClick(event:MouseEvent){
+   const anchor=event.target instanceof Element?event.target.closest("a[href]"):null;
+   const href=anchor?.getAttribute("href")?.toLowerCase();
+   if(href?.startsWith("tel:"))trackContactClick("phone");
+   else if(href?.startsWith("mailto:"))trackContactClick("email");
+  }
+  document.addEventListener("click",onClick,{capture:true});
+  return ()=>document.removeEventListener("click",onClick,{capture:true});
+ },[enabled,choice]);
  if(!enabled||!ready)return null;
  function choose(c:Choice){
   try{localStorage.setItem(KEY,c);}catch{}

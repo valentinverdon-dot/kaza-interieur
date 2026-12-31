@@ -5,7 +5,6 @@ import Image from "next/image";
 export const metadata = createPageMetadata({title: "Entreprise de rénovation à Anglet et au Pays basque", description: "Kaza Intérieur : rénovation de maisons et d’appartements, conception de cuisines et agencement à Anglet, Biarritz et Bayonne. Demandez votre devis.", path: "/", });
 export default function Page(){return <RefonteShell className={"home-page"}><script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(homeStructuredData).replace(/</g,"\\u003c")}} /><section className={"ed-hero wrap"} id={"accueil"}>
 <div className={"ed-hero-copy"}>
-<p className={"ed-place"}>Anglet · Côte basque</p>
 <h1>Rénovation et aménagement intérieur <em>sur la Côte basque.</em></h1>
 <p>Basée à Anglet, Kaza Intérieur vous accompagne pour rénover votre maison ou votre appartement, concevoir votre cuisine et aménager vos espaces. Des solutions adaptées à votre quotidien et à votre budget.</p>
 <div className={"ed-actions"}><a className={"button"} href={"/contact"}>Parlons de votre projet</a><a className={"ed-link"} href={"#expertises"}>Nos expertises</a></div>
@@ -50,5 +49,5 @@ export default function Page(){return <RefonteShell className={"home-page"}><scr
 <div className={"ed-company-pro"} id={"professionnels"}><h3>Vous êtes professionnel ?</h3><p>Architectes, décorateurs et maîtres d’œuvre : Kaza vous accompagne dans vos projets de conception de cuisines, d’agencement et d’aménagement intérieur.</p><a className={"ed-link"} href={"/professionnels"}>Nos collaborations professionnelles</a></div>
 </div>
 </section>
-<section className={"ed-contact"} id={"contact"}><div className={"wrap ed-contact-inner"}><div><h2>Parlons de votre projet.</h2><p>Décrivez-nous votre projet, même si votre budget ou vos choix ne sont pas encore définis.</p></div><div className={"ed-actions"}><a className={"button"} href={"/contact"}>Demander un devis</a><a className={"ed-link"} href={"tel:+33620400372"}>06 20 40 03 72</a></div></div></section>
+<section className={"ed-contact"} id={"contact"}><div className={"wrap ed-contact-inner"}><div><h2>Parlons de votre projet.</h2><p>Décrivez-nous votre projet, même si votre budget ou vos choix ne sont pas encore définis.</p></div><div className={"ed-actions"}><a className={"button"} href={"/contact"}>Demander un devis</a><a className={"ed-link"} href={"tel:+33559561946"}>05 59 56 19 46</a></div></div></section>
 </RefonteShell>;}

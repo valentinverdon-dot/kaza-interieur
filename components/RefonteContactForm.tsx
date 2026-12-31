@@ -40,7 +40,7 @@ export default function RefonteContactForm(){
   <label htmlFor="telephone">Téléphone (facultatif)</label><input type="tel" id="telephone" name="phone" autoComplete="tel" maxLength={30}/>
   <button type="submit" className="button" disabled={status==="sending"}>{status==="sending"?"Envoi en cours…":"Envoyer ma demande"}</button>
   <small className="contact-form-note">Vos informations servent à traiter votre demande. <a href="/politique-confidentialite">Politique de confidentialité</a>.</small>
-  <p className="contact-status" role="status" hidden={status==="idle"||status==="sending"}>{status==="success"?"Merci, votre demande a bien été envoyée. Nous reviendrons vers vous.":status==="error"?"L’envoi n’a pas abouti. Réessayez ou contactez-nous directement au 06 20 40 03 72.":""}</p>
-  <noscript><p>Vous pouvez nous écrire directement à <a href="mailto:valentin@kaza-interieur.fr">valentin@kaza-interieur.fr</a>.</p></noscript>
+  <p className="contact-status" role="status" hidden={status==="idle"||status==="sending"}>{status==="success"?"Merci, votre demande a bien été envoyée. Nous reviendrons vers vous.":status==="error"?"L’envoi n’a pas abouti. Réessayez ou contactez-nous directement au 05 59 56 19 46.":""}</p>
+  <noscript><p>Vous pouvez nous écrire directement à <a href="mailto:contact@kaza-interieur.fr">contact@kaza-interieur.fr</a>.</p></noscript>
  </form>
 }

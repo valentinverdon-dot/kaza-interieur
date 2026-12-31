@@ -25,8 +25,8 @@ const localBusiness = {
       ],
       logo: `${SITE_URL}/kaza-logo.svg`,
       image: `${SITE_URL}/hero.webp`,
-      telephone: "+33620400372",
-      email: "valentin@kaza-interieur.fr",
+      telephone: "+33559561946",
+      email: "contact@kaza-interieur.fr",
       founder: {
         "@type": "Person",
         name: "Valentin Verdon",

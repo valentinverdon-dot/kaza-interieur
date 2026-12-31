@@ -82,7 +82,7 @@ export default function ContactForm({
     if (status === "error") {
       return (
         <p className="text-sm font-medium text-red-600">
-          Une erreur est survenue. Merci de réessayer ou de m&apos;appeler directement au 06 20 40 03 72.
+          Une erreur est survenue. Merci de réessayer ou de m&apos;appeler directement au 05 59 56 19 46.
         </p>
       );
     }

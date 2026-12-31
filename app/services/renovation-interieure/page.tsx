@@ -6,7 +6,7 @@ export const metadata = createPageMetadata({title: "Rénovation maison et appart
 export default function Page(){return <RefonteShell className={"metier-page renovation-page"}><script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify({"@context": "https://schema.org", "@type": "Service", "name": "Rénovation intérieure de maisons et d’appartements", "serviceType": "Rénovation intérieure et aménagement", "provider": businessReference, "areaServed": serviceAreas, "description": "Rénovation intérieure complète ou partielle de maisons et d’appartements : cuisines, salles de bains, agencement, sols, installations techniques et finitions, selon le périmètre défini pour chaque projet.", "@id": "https://www.kaza-interieur.fr/services/renovation-interieure#service", "url": "https://www.kaza-interieur.fr/services/renovation-interieure"}).replace(/</g,"\\u003c")}} /><script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.kaza-interieur.fr/"}, {"@type": "ListItem", "position": 2, "name": "Expertises", "item": "https://www.kaza-interieur.fr/services"}, {"@type": "ListItem", "position": 3, "name": "Rénovation intérieure", "item": "https://www.kaza-interieur.fr/services/renovation-interieure"}]}).replace(/</g,"\\u003c")}} /><div className={"wrap"}><nav className={"crumbs"} aria-label={"Fil d’Ariane"}><a href={"/"}>Accueil</a><span aria-hidden={"true"}>/</span><a href={"/services"}>Expertises</a><span aria-hidden={"true"}>/</span><span aria-current={"page"}>Rénovation intérieure</span></nav></div>
 <section className={"wrap metier-hero"}>
 <div className={"metier-copy"}>
-<p className={"location"}><span></span> Anglet · Côte basque</p>
+
 <h1>Rénovation de maisons et d’appartements au Pays basque</h1>
 <p className={"intro"}>Vous venez d’acquérir un bien ou souhaitez repenser votre logement ? Basée à Anglet, Kaza Intérieur vous accompagne dans vos projets de rénovation intérieure, partielle ou complète, de la définition de vos besoins à la réalisation des travaux.</p>
 <div className={"actions"}><a className={"button"} href={"/contact?projet=R%C3%A9novation%20int%C3%A9rieure"}>Échanger sur mon projet</a><a className={"secondary"} href={"#travaux"}>Découvrir nos solutions</a></div>
@@ -71,6 +71,6 @@ export default function Page(){return <RefonteShell className={"metier-page reno
 
 <section className={"metier-contact"}><div className={"wrap metier-contact-grid"}>
 <div><h2>Parlons de votre projet de rénovation.</h2><p>Indiquez-nous la commune, le type de logement et les travaux envisagés. Si vous connaissez déjà votre calendrier ou votre budget, précisez-les pour préparer notre premier échange.</p></div>
-<div className={"metier-contact-actions"}><a className={"button"} href={"/contact?projet=R%C3%A9novation%20int%C3%A9rieure"}>Échanger sur mon projet</a><a className={"textlink"} href={"tel:+33620400372"}>06 20 40 03 72</a></div>
+<div className={"metier-contact-actions"}><a className={"button"} href={"/contact?projet=R%C3%A9novation%20int%C3%A9rieure"}>Échanger sur mon projet</a><a className={"textlink"} href={"tel:+33559561946"}>05 59 56 19 46</a></div>
 </div></section>
 </RefonteShell>;}

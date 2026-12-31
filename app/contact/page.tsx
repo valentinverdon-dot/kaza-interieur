@@ -7,8 +7,8 @@ export default function Page(){return <RefonteShell className={"metier-page cont
 
 <section className={"wrap contact-layout"}>
 <div className={"contact-information"}>
-<div className={"metier-copy"}><p className={"location"}><span></span> Anglet · Côte basque</p><h1>Parlons de votre projet</h1><p className={"intro"}>Une rénovation, une nouvelle cuisine ou un espace à aménager ? Parlez-nous de votre projet, même si vous n’avez pas encore défini tous les détails.</p></div>
-<div className={"contact-direct"}><h2>Contact direct</h2><a className={"contact-phone"} href={"tel:+33620400372"}>06 20 40 03 72</a><a className={"contact-mail textlink"} href={"mailto:valentin@kaza-interieur.fr"}>valentin@kaza-interieur.fr</a><p>Basés à Anglet, nous intervenons à Biarritz, Bayonne et dans les communes environnantes.</p></div>
+<div className={"metier-copy"}><h1>Parlons de votre projet</h1><p className={"intro"}>Une rénovation, une nouvelle cuisine ou un espace à aménager ? Parlez-nous de votre projet, même si vous n’avez pas encore défini tous les détails.</p></div>
+<div className={"contact-direct"}><h2>Contact direct</h2><a className={"contact-phone"} href={"tel:+33559561946"}>05 59 56 19 46</a><a className={"contact-mail textlink"} href={"mailto:contact@kaza-interieur.fr"}>contact@kaza-interieur.fr</a><p>Basés à Anglet, nous intervenons à Biarritz, Bayonne et dans les communes environnantes.</p></div>
 <div className={"contact-next"}><h2>Et ensuite ?</h2><p>Nous échangeons sur vos besoins, organisons une visite si nécessaire, puis étudions une proposition adaptée au projet.</p></div>
 </div>
 

@@ -116,18 +116,18 @@ export default function Footer() {
             </li>
             <li>
               <a
-                href="tel:0620400372"
+                href="tel:+33559561946"
                 className="text-[#444] transition-colors hover:text-[#1a2e4a]"
               >
-                06 20 40 03 72
+                05 59 56 19 46
               </a>
             </li>
             <li>
               <a
-                href="mailto:valentin@kaza-interieur.fr"
+                href="mailto:contact@kaza-interieur.fr"
                 className="text-[#444] transition-colors hover:text-[#1a2e4a]"
               >
-                valentin@kaza-interieur.fr
+                contact@kaza-interieur.fr
               </a>
             </li>
             <li className="pt-1">

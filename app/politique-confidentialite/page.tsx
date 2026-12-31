@@ -28,10 +28,10 @@ function PolitiqueConfidentialitePage() {
             <br />
             Email :{" "}
             <a
-              href="mailto:valentin@kaza-interieur.fr"
+              href="mailto:contact@kaza-interieur.fr"
               className="text-[#1a2e4a] underline underline-offset-2 hover:text-[#e74c3c]"
             >
-              valentin@kaza-interieur.fr
+              contact@kaza-interieur.fr
             </a>
           </p>
         </section>
@@ -107,10 +107,10 @@ function PolitiqueConfidentialitePage() {
           <p className="mt-4 text-base leading-[1.7] text-[#333]">
             Pour exercer ces droits, contactez :{" "}
             <a
-              href="mailto:valentin@kaza-interieur.fr"
+              href="mailto:contact@kaza-interieur.fr"
               className="text-[#1a2e4a] underline underline-offset-2 hover:text-[#e74c3c]"
             >
-              valentin@kaza-interieur.fr
+              contact@kaza-interieur.fr
             </a>
           </p>
           <p className="mt-4 text-base leading-[1.7] text-[#333]">

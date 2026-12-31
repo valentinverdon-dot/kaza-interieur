@@ -30,14 +30,14 @@ function MentionsLegalesPage() {
             <br />
             SIRET : 901 380 246 00032
             <br />
-            Téléphone : 06 20 40 03 72
+            Téléphone : 05 59 56 19 46
             <br />
             Email :{" "}
             <a
-              href="mailto:valentin@kaza-interieur.fr"
+              href="mailto:contact@kaza-interieur.fr"
               className="text-[#1a2e4a] underline underline-offset-2 hover:text-[#e74c3c]"
             >
-              valentin@kaza-interieur.fr
+              contact@kaza-interieur.fr
             </a>
           </p>
         </section>
@@ -138,10 +138,10 @@ function MentionsLegalesPage() {
           <p className="text-base leading-[1.7] text-[#333]">
             Pour toute question relative au site :{" "}
             <a
-              href="mailto:valentin@kaza-interieur.fr"
+              href="mailto:contact@kaza-interieur.fr"
               className="text-[#1a2e4a] underline underline-offset-2 hover:text-[#e74c3c]"
             >
-              valentin@kaza-interieur.fr
+              contact@kaza-interieur.fr
             </a>
           </p>
         </section>

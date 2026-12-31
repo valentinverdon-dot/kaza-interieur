@@ -7,7 +7,7 @@ export default function Page(){return <RefonteShell className={"metier-page agen
 
 <section className={"wrap metier-hero"}>
 <div className={"metier-copy"}>
-<p className={"location"}><span></span> Anglet · Côte basque</p>
+
 <h1>Agencement intérieur sur mesure au Pays basque</h1>
 <p className={"intro"}>Dressings, bibliothèques, placards ou espaces de travail : Kaza Intérieur conçoit, fournit et installe des agencements adaptés à votre intérieur et à votre budget, à Anglet, Biarritz et Bayonne.</p>
 <div className={"actions"}><a className={"button"} href={"/contact?projet=Agencement%20int%C3%A9rieur"}>Parlons de votre agencement</a><a className={"secondary"} href={"#agencements"}>Découvrir nos solutions</a></div>
@@ -60,5 +60,5 @@ export default function Page(){return <RefonteShell className={"metier-page agen
 <details><summary>Travaillez-vous à partir des plans d’un architecte ou d’un décorateur ?</summary><p>Oui, nous étudions les plans, les dimensions et les finitions demandées pour définir les solutions techniques et les modalités de fourniture et d’installation adaptées au projet.</p></details>
 </div></section>
 
-<section className={"metier-contact"}><div className={"wrap metier-contact-grid"}><div><h2>Parlons de votre prochain agencement.</h2><p>Indiquez-nous la pièce à aménager, les dimensions dont vous disposez et vos besoins de rangement. Nous étudierons ensemble les solutions adaptées à votre budget.</p></div><div className={"metier-contact-actions"}><a className={"button"} href={"/contact?projet=Agencement%20int%C3%A9rieur"}>Parlons de votre agencement</a><a className={"textlink"} href={"tel:+33620400372"}>06 20 40 03 72</a></div></div></section>
+<section className={"metier-contact"}><div className={"wrap metier-contact-grid"}><div><h2>Parlons de votre prochain agencement.</h2><p>Indiquez-nous la pièce à aménager, les dimensions dont vous disposez et vos besoins de rangement. Nous étudierons ensemble les solutions adaptées à votre budget.</p></div><div className={"metier-contact-actions"}><a className={"button"} href={"/contact?projet=Agencement%20int%C3%A9rieur"}>Parlons de votre agencement</a><a className={"textlink"} href={"tel:+33559561946"}>05 59 56 19 46</a></div></div></section>
 </RefonteShell>;}

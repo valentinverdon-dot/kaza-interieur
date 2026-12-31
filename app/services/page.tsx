@@ -4,7 +4,7 @@ import Image from "next/image";
 export const metadata = createPageMetadata({title: "Nos expertises en rénovation et aménagement", description: "Rénovation intérieure, conception de cuisines, agencement sur mesure et sols : découvrez les expertises de Kaza Intérieur à Anglet, Biarritz et Bayonne.", path: "/services", });
 export default function Page(){return <RefonteShell className={"metier-page expertises-page"}><script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.kaza-interieur.fr/"}, {"@type": "ListItem", "position": 2, "name": "Expertises", "item": "https://www.kaza-interieur.fr/services"}]}).replace(/</g,"\\u003c")}} /><div className={"wrap"}><nav className={"crumbs"} aria-label={"Fil d’Ariane"}><a href={"/"}>Accueil</a><span aria-hidden={"true"}>/</span><span aria-current={"page"}>Expertises</span></nav></div>
 <section className={"wrap expertise-intro"}>
-<div className={"metier-copy"}><p className={"location"}><span></span> Anglet · Côte basque</p><h1>Nos expertises en rénovation et aménagement intérieur</h1></div>
+<div className={"metier-copy"}><h1>Nos expertises en rénovation et aménagement intérieur</h1></div>
 <p>Rénover un logement, concevoir une cuisine ou repenser vos espaces : Kaza Intérieur vous accompagne à Anglet, Biarritz, Bayonne et sur la Côte basque, selon vos besoins et votre budget.</p>
 </section>
 <section className={"wrap expertise-showcase"} aria-label={"Les expertises de Kaza Intérieur"}>

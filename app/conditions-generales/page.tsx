@@ -20,7 +20,7 @@ const articles: Article[] = [
     paragraphs: [
       {
         label: "Prestataire",
-        text: "Kaza Intérieur est le nom commercial de Valentin Verdon, entrepreneur individuel, SIRET 901 380 246 00032, domicilié 6 allée du Professeur Henri Gavel, 64600 Anglet. Contact : valentin@kaza-interieur.fr.",
+        text: "Kaza Intérieur est le nom commercial de Valentin Verdon, entrepreneur individuel, SIRET 901 380 246 00032, domicilié 6 allée du Professeur Henri Gavel, 64600 Anglet. Contact : contact@kaza-interieur.fr.",
       },
       {
         label: "Champ d'application",
@@ -266,7 +266,7 @@ const articles: Article[] = [
       },
       {
         label: "Données personnelles",
-        text: "Le prestataire traite les données nécessaires à la gestion des devis, chantiers, factures, garanties et obligations légales. Le client peut exercer ses droits d'accès, rectification, limitation, opposition, portabilité ou effacement, lorsqu'ils sont applicables, en écrivant à valentin@kaza-interieur.fr.",
+        text: "Le prestataire traite les données nécessaires à la gestion des devis, chantiers, factures, garanties et obligations légales. Le client peut exercer ses droits d'accès, rectification, limitation, opposition, portabilité ou effacement, lorsqu'ils sont applicables, en écrivant à contact@kaza-interieur.fr.",
       },
     ],
   },
@@ -275,7 +275,7 @@ const articles: Article[] = [
     paragraphs: [
       {
         label: "Réclamation préalable",
-        text: "Toute difficulté est d'abord adressée par écrit à Kaza Intérieur, 6 allée du Professeur Henri Gavel, 64600 Anglet, ou à valentin@kaza-interieur.fr, afin de rechercher une solution amiable.",
+        text: "Toute difficulté est d'abord adressée par écrit à Kaza Intérieur, 6 allée du Professeur Henri Gavel, 64600 Anglet, ou à contact@kaza-interieur.fr, afin de rechercher une solution amiable.",
       },
       {
         label: "Médiateur de la consommation",
@@ -361,7 +361,7 @@ function ConditionsGeneralesPage() {
           </h2>
           <p className="mt-4 text-base leading-[1.75] text-[#555]">
             À l’attention de Kaza Intérieur - Valentin Verdon EI, 6 allée du
-            Professeur Henri Gavel, 64600 Anglet, valentin@kaza-interieur.fr :
+            Professeur Henri Gavel, 64600 Anglet, contact@kaza-interieur.fr :
             Je/Nous (*) vous notifie/notifions (*) par la présente ma/notre (*)
             rétractation du contrat portant sur la prestation de services
             ci-dessous : [description] ; commandée le : [date] ; nom du/des

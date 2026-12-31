@@ -37,8 +37,8 @@ export const homeStructuredData = {
       ...businessReference,
       url: SITE_URL,
       description: "Entreprise de rénovation et d’aménagement intérieur basée à Anglet : rénovation intérieure, conception de cuisines, agencement et revêtements de sol.",
-      telephone: "+33620400372",
-      email: "valentin@kaza-interieur.fr",
+      telephone: "+33559561946",
+      email: "contact@kaza-interieur.fr",
       founder: { "@type": "Person", name: "Valentin Verdon" },
       address: {
         "@type": "PostalAddress",
@@ -54,8 +54,8 @@ export const homeStructuredData = {
       ],
       contactPoint: {
         "@type": "ContactPoint",
-        telephone: "+33620400372",
-        email: "valentin@kaza-interieur.fr",
+        telephone: "+33559561946",
+        email: "contact@kaza-interieur.fr",
         contactType: "customer service",
         availableLanguage: "fr",
       },

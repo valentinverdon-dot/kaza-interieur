@@ -5,7 +5,7 @@ export const metadata = createPageMetadata({title: "Réalisations de cuisines, a
 export default function Page(){return <RefonteShell className={"metier-page portfolio-page"}><script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.kaza-interieur.fr/"}, {"@type": "ListItem", "position": 2, "name": "Réalisations", "item": "https://www.kaza-interieur.fr/realisations"}]}).replace(/</g,"\\u003c")}} /><div className={"wrap"}><nav className={"crumbs"} aria-label={"Fil d’Ariane"}><a href={"/"}>Accueil</a><span aria-hidden={"true"}>/</span><span aria-current={"page"}>Réalisations</span></nav></div>
 
 <section className={"wrap portfolio-intro"}>
-<div className={"metier-copy"}><p className={"location"}><span></span> Anglet · Côte basque</p><h1>Nos réalisations au Pays basque</h1></div>
+<div className={"metier-copy"}><h1>Nos réalisations au Pays basque</h1></div>
 <div><p className={"portfolio-lead"}>Découvrez une sélection de nos projets de cuisines, d’agencement intérieur et de sols à Anglet, Biarritz et Bayonne.</p></div>
 </section>
 <section className={"wrap portfolio-gallery"} id={"projets"} aria-label={"Sélection de chantiers"}>
@@ -41,5 +41,5 @@ export default function Page(){return <RefonteShell className={"metier-page port
 <a href={"/realisations/pose-parquet-contrecolle-anglet"} className={"textlink"}>Découvrir le projet</a></article>
 </div></section>
 
-<section className={"metier-contact"}><div className={"wrap metier-contact-grid"}><div><h2>Et si le prochain projet était le vôtre ?</h2><p>Parlez-nous de votre logement et des espaces que vous souhaitez transformer.</p></div><div className={"metier-contact-actions"}><a className={"button"} href={"/contact"}>Parlons de votre projet</a><a className={"textlink"} href={"tel:+33620400372"}>06 20 40 03 72</a></div></div></section>
+<section className={"metier-contact"}><div className={"wrap metier-contact-grid"}><div><h2>Et si le prochain projet était le vôtre ?</h2><p>Parlez-nous de votre logement et des espaces que vous souhaitez transformer.</p></div><div className={"metier-contact-actions"}><a className={"button"} href={"/contact"}>Parlons de votre projet</a><a className={"textlink"} href={"tel:+33559561946"}>05 59 56 19 46</a></div></div></section>
 </RefonteShell>;}

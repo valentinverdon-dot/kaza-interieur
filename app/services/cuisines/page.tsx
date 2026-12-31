@@ -7,7 +7,7 @@ export default function Page(){return <RefonteShell className={"metier-page cuis
 
 <section className={"wrap metier-hero"}>
 <div className={"metier-copy"}>
-<p className={"location"}><span></span> Anglet · Côte basque</p>
+
 <h1>Conception de cuisines personnalisées au Pays basque</h1>
 <p className={"intro"}>Du premier plan à l’installation, Kaza Intérieur conçoit et fournit des cuisines adaptées à votre espace, à vos habitudes et à votre budget. Basés à Anglet, nous intervenons à Biarritz, Bayonne et sur la Côte basque.</p>
 <div className={"actions"}><a className={"button"} href={"/contact?projet=Cuisine"}>Parlons de votre cuisine</a><a className={"secondary"} href={"#professionnels-cuisine"}>Vous êtes professionnel ?</a></div>
@@ -63,5 +63,5 @@ export default function Page(){return <RefonteShell className={"metier-page cuis
 <details><summary>Travaillez-vous à partir des plans d’un architecte ou d’un décorateur ?</summary><p>Oui, nous pouvons étudier votre dossier et les contraintes techniques afin de définir une solution adaptée au projet et les modalités de collaboration.</p></details>
 </div></section>
 
-<section className={"metier-contact"}><div className={"wrap metier-contact-grid"}><div><h2>Imaginons votre prochaine cuisine.</h2><p>Indiquez-nous la commune, vos envies et la configuration de la pièce. Si vous avez déjà une idée de votre budget, partagez-la avec nous.</p></div><div className={"metier-contact-actions"}><a className={"button"} href={"/contact?projet=Cuisine"}>Parlons de votre cuisine</a><a className={"textlink"} href={"tel:+33620400372"}>06 20 40 03 72</a></div></div></section>
+<section className={"metier-contact"}><div className={"wrap metier-contact-grid"}><div><h2>Imaginons votre prochaine cuisine.</h2><p>Indiquez-nous la commune, vos envies et la configuration de la pièce. Si vous avez déjà une idée de votre budget, partagez-la avec nous.</p></div><div className={"metier-contact-actions"}><a className={"button"} href={"/contact?projet=Cuisine"}>Parlons de votre cuisine</a><a className={"textlink"} href={"tel:+33559561946"}>05 59 56 19 46</a></div></div></section>
 </RefonteShell>;}

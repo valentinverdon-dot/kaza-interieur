@@ -46,7 +46,7 @@ function PolitiqueConfidentialitePage() {
             numéro de téléphone (facultatif), profil, type de projet, commune, budget estimé, calendrier, organisation et contenu de votre message, selon les champs renseignés.
           </p>
           <p className="mt-4 text-base leading-[1.7] text-[#333]">
-            Les outils facultatifs de mesure d&apos;audience et de suivi des campagnes Google Ads ne sont chargés qu&apos;après acceptation de vos préférences de confidentialité.
+            Google Analytics 4, notre outil facultatif de mesure d&apos;audience, n&apos;est chargé qu&apos;après votre acceptation. Il mesure notamment les pages consultées, les sources de trafic et les interactions de contact. Le contenu de vos demandes de devis n&apos;est pas transmis à Google Analytics.
           </p>
         </section>
 
@@ -90,7 +90,7 @@ function PolitiqueConfidentialitePage() {
           </h2>
           <p className="text-base leading-[1.7] text-[#333]">
             Vos données ne sont ni vendues, ni cédées, ni transmises à des tiers
-            à des fins commerciales. Elles sont traitées pour Kaza Intérieur par Valentin Verdon et, pour les besoins techniques du service, par les prestataires d&apos;hébergement et d&apos;envoi des emails (Vercel et Resend).
+            à des fins commerciales. Elles sont traitées pour Kaza Intérieur par Valentin Verdon et, pour les besoins techniques du service, par les prestataires d&apos;hébergement et d&apos;envoi des emails (Vercel et Resend). Si vous acceptez la mesure d&apos;audience, Google Analytics traite également les données de fréquentation du site.
           </p>
         </section>
 
@@ -133,7 +133,7 @@ function PolitiqueConfidentialitePage() {
             Cookies
           </h2>
           <p className="text-base leading-[1.7] text-[#333]">
-            Les outils facultatifs de mesure et de suivi publicitaire ne sont activés qu&apos;après votre choix. Vous pouvez refuser ou modifier votre choix à tout moment via « Gestion des cookies ». Votre préférence est conservée localement dans votre navigateur.
+            Les cookies facultatifs de mesure d&apos;audience de Google Analytics ne sont activés qu&apos;après votre acceptation. Le suivi Google Ads et les fonctionnalités de personnalisation publicitaire sont désactivés. Vous pouvez refuser ou modifier votre choix à tout moment via « Gestion des cookies ». Votre préférence est conservée localement dans votre navigateur.
           </p>
         </section>
 

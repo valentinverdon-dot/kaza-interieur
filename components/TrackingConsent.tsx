@@ -2,8 +2,6 @@
 import {useEffect,useState} from "react";
 import Script from "next/script";
 
-const AD_ID="AW-18494243436";
-const ADS_CONVERSION="AW-18494243436/F9ULCNPk-5AdEOyE3_JE";
 // GA4 measurement IDs are public identifiers, not credentials.
 const GA_ID=process.env.NEXT_PUBLIC_GA4_ID || "G-22LH7TXYBQ";
 const KEY="kaza-tracking-consent";
@@ -17,7 +15,6 @@ function consentedGtag(){
 export function trackLead(){
  const gtag=consentedGtag();
  if(!gtag)return;
- gtag("event","conversion",{send_to:ADS_CONVERSION,value:1.0,currency:"EUR"});
  if(GA_ID)gtag("event","generate_lead",{send_to:GA_ID});
 }
 export function trackContactClick(method:"phone"|"email"){
@@ -55,11 +52,11 @@ export default function TrackingConsent({enabled}:{enabled:boolean}){
   setChoice(c);setEditing(false);
  }
  return <>
- {choice==="yes"&&<>
- <Script id="kaza-gtag-init" strategy="afterInteractive">{`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('consent','default',{ad_storage:'granted',analytics_storage:${GA_ID?"'granted'":"'denied'"},ad_user_data:'granted',ad_personalization:'denied'});gtag('config',${JSON.stringify(AD_ID)},{allow_ad_personalization_signals:false});${GA_ID?`gtag('config',${JSON.stringify(GA_ID)});`:""}`}</Script>
- <Script src={`https://www.googletagmanager.com/gtag/js?id=${AD_ID}`} strategy="afterInteractive"/>
+ {choice==="yes"&&GA_ID&&<>
+ <Script id="kaza-gtag-init" strategy="afterInteractive">{`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('consent','default',{ad_storage:'denied',analytics_storage:'granted',ad_user_data:'denied',ad_personalization:'denied'});gtag('set','allow_google_signals',false);gtag('set','allow_ad_personalization_signals',false);gtag('config',${JSON.stringify(GA_ID)},{allow_google_signals:false,allow_ad_personalization_signals:false});`}</Script>
+ <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive"/>
  </>}
- {(!choice||editing)&&<section className="cookie-notice" aria-label="Préférences de confidentialité"><p>Nous utilisons des outils de mesure et de suivi publicitaire facultatifs pour évaluer nos campagnes. <a href="/politique-confidentialite">En savoir plus</a>.</p><div><button type="button" onClick={()=>choose("no")}>Refuser</button><button type="button" onClick={()=>choose("yes")}>Accepter</button></div></section>}
+ {(!choice||editing)&&<section className="cookie-notice" aria-label="Préférences de confidentialité"><p>Nous utilisons Google Analytics, avec votre accord, pour mesurer la fréquentation du site et améliorer nos services. <a href="/politique-confidentialite">En savoir plus</a>.</p><div><button type="button" onClick={()=>choose("no")}>Refuser</button><button type="button" onClick={()=>choose("yes")}>Accepter</button></div></section>}
  {choice&&!editing&&<button type="button" className="cookie-settings" onClick={()=>setEditing(true)}>Gestion des cookies</button>}
  </>;
 }

@@ -96,6 +96,23 @@ function MentionsLegalesPage() {
           </p>
         </section>
 
+        <section id="credits-photos">
+          <h2 className="mt-8 mb-3 text-2xl font-semibold text-[#1a2e4a]">
+            Crédits photographiques
+          </h2>
+          <p className="text-base leading-[1.7] text-[#333]">
+            Les photographies d’illustration issues d’Unsplash présentent des ambiances
+            d’intérieur et ne constituent pas des réalisations de Kaza Intérieur.
+            Les chantiers de Kaza sont présentés dans la rubrique Réalisations.
+          </p>
+          <ul className="list-disc pl-5 text-base leading-[1.7] text-[#333]">
+            <li><a href="https://unsplash.com/photos/modern-living-room-with-beige-furniture-BRgyXJDJKBk" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">Alef Morais / Unsplash</a></li>
+            <li><a href="https://unsplash.com/photos/modern-kitchen-with-walnut-cabinets-6nKmXEreRqI" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">Antoine Pouligny / Unsplash</a></li>
+            <li><a href="https://unsplash.com/photos/spacious-living-room-and-kitchen-with-wooden-built-in-shelves-p_9w69xML7o" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">Clay Banks / Unsplash</a></li>
+            <li><a href="https://unsplash.com/photos/walk-in-closet-with-wooden-shelves-eS5kmDAIhbw" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">PAINTIT / Unsplash</a></li>
+          </ul>
+        </section>
+
         <section>
           <h2 className="mt-8 mb-3 text-2xl font-semibold text-[#1a2e4a]">
             Assurances

@@ -9,7 +9,7 @@ export default function Page(){return <RefonteShell className={"metier-page sols
 <h1>Rénovation de sols et pose de parquet au Pays basque</h1>
 <p className={"intro"}>Du choix du revêtement à la pose, Kaza Intérieur accompagne la rénovation de vos sols, pour une pièce ou l’ensemble de votre logement. Basés à Anglet, nous intervenons à Biarritz, Bayonne et sur la Côte basque.</p>
 <div className={"actions"}><a className={"button"} href={"/contact?projet=Sols%20et%20parquets"}>Parlons de votre projet</a><a className={"secondary"} href={"#revetements"}>Découvrir les revêtements</a></div></div>
-<figure><Image src={"/kaza-refonte/salon.jpg"} alt={"Salon ouvert sur une cuisine, avec sol effet bois et mobilier intégré"} width={1400} height={933} fetchPriority={"high"} sizes="(max-width: 760px) 100vw, 55vw" /><figcaption>Photo d’inspiration · <a href={"https://unsplash.com/photos/spacious-living-room-and-kitchen-with-wooden-built-in-shelves-p_9w69xML7o"} target={"_blank"} rel={"noopener"}>Clay Banks / Unsplash</a></figcaption></figure>
+<figure><Image src={"/kaza-refonte/salon.jpg"} alt={"Salon ouvert sur une cuisine, avec sol effet bois et mobilier intégré"} width={1400} height={933} fetchPriority={"high"} sizes="(max-width: 760px) 100vw, 55vw" /></figure>
 </section>
 <div className={"trust"}><div className={"wrap trust-row"}><div><span className={"mark"}></span>Choix adapté à votre intérieur</div><div><span className={"mark"}></span>Attention portée au support</div><div><span className={"mark"}></span>Pose et finitions soignées</div></div></div>
 

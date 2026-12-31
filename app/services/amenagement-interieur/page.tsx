@@ -12,14 +12,14 @@ export default function Page(){return <RefonteShell className={"metier-page agen
 <p className={"intro"}>Dressings, bibliothèques, placards ou espaces de travail : Kaza Intérieur conçoit, fournit et installe des agencements adaptés à votre intérieur et à votre budget, à Anglet, Biarritz et Bayonne.</p>
 <div className={"actions"}><a className={"button"} href={"/contact?projet=Agencement%20int%C3%A9rieur"}>Parlons de votre agencement</a><a className={"secondary"} href={"#agencements"}>Découvrir nos solutions</a></div>
 </div>
-<figure><Image src={"/kaza-refonte/agencement.jpg"} alt={"Dressing aménagé avec penderies, étagères et rangement intégré en bois"} width={1400} height={2100} fetchPriority={"high"} sizes="(max-width: 760px) 100vw, 55vw" /><figcaption>Photo d’inspiration · <a href={"https://unsplash.com/photos/walk-in-closet-with-wooden-shelves-eS5kmDAIhbw"} target={"_blank"} rel={"noopener"}>PAINTIT / Unsplash</a></figcaption></figure>
+<figure><Image src={"/kaza-refonte/agencement.jpg"} alt={"Dressing aménagé avec penderies, étagères et rangement intégré en bois"} width={1400} height={2100} fetchPriority={"high"} sizes="(max-width: 760px) 100vw, 55vw" /></figure>
 </section>
 <div className={"trust"}><div className={"wrap trust-row"}><div><span className={"mark"}></span>Conception adaptée à votre espace</div><div><span className={"mark"}></span>Choix adaptés à votre budget</div><div><span className={"mark"}></span>Installation soignée</div></div></div>
 
 <section className={"renovation-expertises agencement-design"} id={"agencements"}><div className={"wrap renovation-expertises-inner"}>
 <div className={"renovation-expertises-heading"} id={"conception"}><h2>Un agencement pour chaque espace.</h2><p>Nous concevons des solutions qui exploitent les dimensions de vos pièces, facilitent votre quotidien et s’intègrent naturellement à votre intérieur.</p></div>
 <div className={"renovation-expertises-layout"}>
-<figure><Image src={"/kaza-refonte/salon.jpg"} alt={"Bibliothèque en bois intégrée dans un salon, avec rangements et étagères ouverts"} width={1400} height={933} loading={"lazy"} sizes="(max-width: 760px) 100vw, 55vw" /><figcaption>Photo d’inspiration · <a href={"https://unsplash.com/photos/spacious-living-room-and-kitchen-with-wooden-built-in-shelves-p_9w69xML7o"} target={"_blank"} rel={"noopener"}>Clay Banks / Unsplash</a></figcaption></figure>
+<figure><Image src={"/kaza-refonte/salon.jpg"} alt={"Bibliothèque en bois intégrée dans un salon, avec rangements et étagères ouverts"} width={1400} height={933} loading={"lazy"} sizes="(max-width: 760px) 100vw, 55vw" /></figure>
 <div className={"renovation-expertises-grid"}>
 <article><h3>Dressings sur mesure</h3><p>Penderies, tiroirs et étagères adaptés à vos vêtements, à vos habitudes et à l’espace disponible.</p></article>
 <article><h3>Placards et rangements intégrés</h3><p>Entrées, chambres et couloirs : des rangements qui exploitent la hauteur et la profondeur disponibles.</p></article>

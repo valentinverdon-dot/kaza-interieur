@@ -11,7 +11,7 @@ export default function Page(){return <RefonteShell className={"metier-page reno
 <p className={"intro"}>Vous venez d’acquérir un bien ou souhaitez repenser votre logement ? Basée à Anglet, Kaza Intérieur vous accompagne dans vos projets de rénovation intérieure, partielle ou complète, de la définition de vos besoins à la réalisation des travaux.</p>
 <div className={"actions"}><a className={"button"} href={"/contact?projet=R%C3%A9novation%20int%C3%A9rieure"}>Échanger sur mon projet</a><a className={"secondary"} href={"#travaux"}>Découvrir nos solutions</a></div>
 </div>
-<figure><Image src={"/kaza-refonte/salon.jpg"} alt={"Intérieur de maison rénové en bois clair et tons naturels, cuisine ouverte sur le salon"} width={1400} height={933} fetchPriority={"high"} sizes="(max-width: 760px) 100vw, 55vw" /><figcaption>Photo d’inspiration · <a href={"https://unsplash.com/photos/spacious-living-room-and-kitchen-with-wooden-built-in-shelves-p_9w69xML7o"} target={"_blank"} rel={"noopener"}>Clay Banks / Unsplash</a></figcaption></figure>
+<figure><Image src={"/kaza-refonte/salon.jpg"} alt={"Intérieur de maison rénové en bois clair et tons naturels, cuisine ouverte sur le salon"} width={1400} height={933} fetchPriority={"high"} sizes="(max-width: 760px) 100vw, 55vw" /></figure>
 </section>
 <div className={"trust"}><div className={"wrap trust-row"}><div><span className={"mark"}></span>Une entreprise locale</div><div><span className={"mark"}></span>Un projet défini ensemble</div><div><span className={"mark"}></span>Un devis adapté à vos besoins</div></div></div>
 
@@ -26,7 +26,7 @@ export default function Page(){return <RefonteShell className={"metier-page reno
 <section className={"renovation-expertises"} id={"travaux"}><div className={"wrap renovation-expertises-inner"}>
 <div className={"renovation-expertises-heading"}><h2>Des expertises complémentaires pour votre rénovation.</h2><p>Nous réunissons les compétences nécessaires à votre projet pour vous proposer des solutions adaptées à votre logement et à votre budget.</p></div>
 <div className={"renovation-expertises-layout"}>
-<figure><Image src={"/kaza-refonte/hero.jpg"} alt={"Salon aux finitions soignées et aux tons chaleureux"} width={1800} height={1200} loading={"lazy"} sizes="(max-width: 760px) 100vw, 55vw" /><figcaption>Photo d’inspiration · <a href={"https://unsplash.com/photos/modern-living-room-with-beige-furniture-BRgyXJDJKBk"} target={"_blank"} rel={"noopener"}>Alef Morais / Unsplash</a></figcaption></figure>
+<figure><Image src={"/kaza-refonte/hero.jpg"} alt={"Salon aux finitions soignées et aux tons chaleureux"} width={1800} height={1200} loading={"lazy"} sizes="(max-width: 760px) 100vw, 55vw" /></figure>
 <div className={"renovation-expertises-grid"}>
 <article><h3><a href={"/services/cuisines"}>Conception de cuisines</a></h3><p>Des cuisines personnalisées, de la conception à la fourniture et à l’installation.</p></article>
 <article><h3>Rénovation de salles de bains</h3><p>Aménagement, douche, sanitaires, revêtements et rangements adaptés.</p></article>

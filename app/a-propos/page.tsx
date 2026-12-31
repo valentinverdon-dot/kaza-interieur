@@ -10,7 +10,7 @@ export default function Page(){return <RefonteShell className={"metier-page abou
 <h1>Kaza Intérieur, entreprise de rénovation à Anglet</h1>
 <p className={"intro"}>Nous accompagnons les particuliers et les professionnels dans leurs projets de rénovation, de cuisine et d’agencement intérieur. Notre approche : créer des espaces fonctionnels, chaleureux et adaptés à votre quotidien comme à votre budget.</p>
 <div className={"actions"}><a className={"button"} href={"/contact"}>Parlons de votre projet</a><a className={"secondary"} href={"/services"}>Découvrir nos expertises</a></div></div>
-<figure><Image src={"/kaza-refonte/hero.jpg"} alt={"Salon contemporain aux tons naturels, mobilier confortable et lumière douce"} width={1800} height={1200} fetchPriority={"high"} sizes="(max-width: 760px) 100vw, 55vw" /><figcaption>Photo d’inspiration · <a href={"https://unsplash.com/photos/modern-living-room-with-beige-furniture-BRgyXJDJKBk"} target={"_blank"} rel={"noopener"}>Alef Morais / Unsplash</a></figcaption></figure>
+<figure><Image src={"/kaza-refonte/hero.jpg"} alt={"Salon contemporain aux tons naturels, mobilier confortable et lumière douce"} width={1800} height={1200} fetchPriority={"high"} sizes="(max-width: 760px) 100vw, 55vw" /></figure>
 </section>
 <div className={"trust"}><div className={"wrap trust-row"}><div><span className={"mark"}></span>Une entreprise de proximité</div><div><span className={"mark"}></span>Des projets définis ensemble</div><div><span className={"mark"}></span>Un interlocuteur dédié</div></div></div>
 

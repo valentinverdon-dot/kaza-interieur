@@ -12,14 +12,14 @@ export default function Page(){return <RefonteShell className={"metier-page cuis
 <p className={"intro"}>Du premier plan à l’installation, Kaza Intérieur conçoit et fournit des cuisines adaptées à votre espace, à vos habitudes et à votre budget. Basés à Anglet, nous intervenons à Biarritz, Bayonne et sur la Côte basque.</p>
 <div className={"actions"}><a className={"button"} href={"/contact?projet=Cuisine"}>Parlons de votre cuisine</a><a className={"secondary"} href={"#professionnels-cuisine"}>Vous êtes professionnel ?</a></div>
 </div>
-<figure><Image src={"/kaza-refonte/cuisine.jpg"} alt={"Cuisine contemporaine aux façades en bois et plan de travail clair"} width={1400} height={933} fetchPriority={"high"} sizes="(max-width: 760px) 100vw, 55vw" /><figcaption>Photo d’inspiration · <a href={"https://unsplash.com/photos/modern-kitchen-with-walnut-cabinets-6nKmXEreRqI"} target={"_blank"} rel={"noopener"}>Antoine Pouligny / Unsplash</a></figcaption></figure>
+<figure><Image src={"/kaza-refonte/cuisine.jpg"} alt={"Cuisine contemporaine aux façades en bois et plan de travail clair"} width={1400} height={933} fetchPriority={"high"} sizes="(max-width: 760px) 100vw, 55vw" /></figure>
 </section>
 <div className={"trust"}><div className={"wrap trust-row"}><div><span className={"mark"}></span>Conception personnalisée</div><div><span className={"mark"}></span>Choix adaptés à votre budget</div><div><span className={"mark"}></span>Installation soignée</div></div></div>
 
 <section className={"renovation-expertises cuisine-design"} id={"conception"}><div className={"wrap renovation-expertises-inner"}>
 <div className={"renovation-expertises-heading"}><h2>Une cuisine pensée pour votre quotidien.</h2><p>Nous pensons chaque cuisine comme une pièce de vie, en conciliant esthétique, fonctionnalité et budget.</p></div>
 <div className={"renovation-expertises-layout"}>
-<figure><Image src={"/kaza-refonte/salon.jpg"} alt={"Cuisine ouverte sur le salon avec des rangements intégrés et des assises au comptoir"} width={1400} height={933} loading={"lazy"} sizes="(max-width: 760px) 100vw, 55vw" /><figcaption>Photo d’inspiration · <a href={"https://unsplash.com/photos/spacious-living-room-and-kitchen-with-wooden-built-in-shelves-p_9w69xML7o"} target={"_blank"} rel={"noopener"}>Clay Banks / Unsplash</a></figcaption></figure>
+<figure><Image src={"/kaza-refonte/salon.jpg"} alt={"Cuisine ouverte sur le salon avec des rangements intégrés et des assises au comptoir"} width={1400} height={933} loading={"lazy"} sizes="(max-width: 760px) 100vw, 55vw" /></figure>
 <div className={"renovation-expertises-grid"}>
 <article><h3>Implantation et ergonomie</h3><p>Cuisine ouverte ou fermée, en L, linéaire ou avec îlot : nous étudions la circulation et les usages de chaque espace.</p></article>
 <article><h3>Matériaux et finitions</h3><p>Façades, coloris, plans de travail et poignées, selon vos envies et les gammes disponibles.</p></article>

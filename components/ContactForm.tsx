@@ -2,7 +2,7 @@
 
 import { FormEvent, useState } from "react";
 
-const GOOGLE_ADS_CONVERSION_SEND_TO = "AW-18494243436/F9ULCNPk-5AdEOyE3_JE";
+import { trackLead } from "@/components/TrackingConsent";
 
 declare global {
   interface Window {
@@ -14,16 +14,6 @@ type ContactFormProps = {
   dark?: boolean;
   horizontal?: boolean;
 };
-
-function trackQuoteRequestConversion() {
-  if (typeof window.gtag !== "function") return;
-
-  window.gtag("event", "conversion", {
-    send_to: GOOGLE_ADS_CONVERSION_SEND_TO,
-    value: 1.0,
-    currency: "EUR",
-  });
-}
 
 export default function ContactForm({
   dark = false,
@@ -52,7 +42,7 @@ export default function ContactForm({
 
       if (res.ok) {
         if (!website.trim()) {
-          trackQuoteRequestConversion();
+          trackLead();
         }
         setStatus("success");
         form.reset();

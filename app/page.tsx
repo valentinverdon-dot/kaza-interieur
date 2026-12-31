@@ -1,8 +1,9 @@
+import { homeStructuredData } from "@/lib/structured-data";
 import RefonteShell from "@/components/RefonteShell";
 import { createPageMetadata } from "@/lib/metadata";
 import Image from "next/image";
 export const metadata = createPageMetadata({title: "Entreprise de rénovation à Anglet et au Pays basque", description: "Kaza Intérieur accompagne vos projets de rénovation et d’aménagement à Anglet, Biarritz, Bayonne et sur la Côte basque. Parlons de votre projet.", path: "/", });
-export default function Page(){return <RefonteShell className={"home-page"}><script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify({"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "@id": "https://www.kaza-interieur.fr/#kaza-interieur", "name": "Kaza Intérieur", "url": "https://www.kaza-interieur.fr/", "description": "Entreprise de rénovation et d’aménagement intérieur basée à Anglet : rénovation intérieure, conception de cuisines, agencement et revêtements de sol.", "telephone": "+33620400372", "email": "valentin@kaza-interieur.fr", "areaServed": [{"@type": "City", "name": "Anglet"}, {"@type": "City", "name": "Biarritz"}, {"@type": "City", "name": "Bayonne"}, {"@type": "City", "name": "Bidart"}, {"@type": "City", "name": "Bassussarry"}, {"@type": "City", "name": "Arcangues"}], "address": {"@type": "PostalAddress", "addressLocality": "Anglet", "addressRegion": "Nouvelle-Aquitaine", "addressCountry": "FR"}}).replace(/</g,"\\u003c")}} /><section className={"ed-hero wrap"} id={"accueil"}>
+export default function Page(){return <RefonteShell className={"home-page"}><script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(homeStructuredData).replace(/</g,"\\u003c")}} /><section className={"ed-hero wrap"} id={"accueil"}>
 <div className={"ed-hero-copy"}>
 <p className={"ed-place"}>Anglet · Côte basque</p>
 <h1>Rénovation et aménagement intérieur <em>sur la Côte basque.</em></h1>

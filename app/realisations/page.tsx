@@ -1,3 +1,4 @@
+import Image from "next/image";
 import RefonteShell from "@/components/RefonteShell";
 import { createPageMetadata } from "@/lib/metadata";
 export const metadata = createPageMetadata({title: "Réalisations de cuisines, agencements et sols au Pays basque", description: "Découvrez les réalisations de Kaza Intérieur : installations de cuisines, agencements et pose de parquets à Anglet, Biarritz et Bayonne.", path: "/realisations", });
@@ -19,24 +20,24 @@ export default function Page(){return <RefonteShell className={"metier-page port
 
 <div className={"portfolio-grid portfolio-visual-grid"}>
 <article className={"portfolio-card"} id={"cuisine-ikea"} data-category={"cuisines"}>
-<div className={"portfolio-photo"}><div className={"portfolio-placeholder"}><span>Photo à venir</span></div></div>
+<div className={"portfolio-photo"}><Image src="/projects/project-1-cuisine/Cuisine_8.webp" alt="Cuisine IKEA blanche après installation à Anglet" width={1126} height={2000} sizes="(max-width: 760px) 100vw, (max-width: 1000px) 50vw, 33vw" style={{height:"auto"}} /></div>
 <div className={"portfolio-caption"}><p className={"portfolio-meta"}>Anglet <span aria-hidden={"true"}>·</span> Installation de cuisine</p><h2><a href={"/realisations/pose-cuisine-ikea-anglet"}>Installation d’une cuisine IKEA</a></h2><a className={"textlink"} href={"/services/cuisines"}>Découvrir nos cuisines</a></div>
 <a href={"/realisations/pose-cuisine-ikea-anglet"} className={"textlink"}>Découvrir le projet</a></article>
 <article className={"portfolio-card"} id={"cuisine-ixina"} data-category={"cuisines"}>
-<div className={"portfolio-photo"}><div className={"portfolio-placeholder"}><span>Photo à venir</span></div></div>
+<div className={"portfolio-photo"}><Image src="/projects/cuisine-noire-anglet/cuisine-noire-bois-ilot-anglet.webp" alt="Cuisine noire et bois avec îlot central à Anglet" width={1600} height={1200} sizes="(max-width: 760px) 100vw, (max-width: 1000px) 50vw, 33vw" style={{height:"auto"}} /></div>
 <div className={"portfolio-caption"}><p className={"portfolio-meta"}>Anglet <span aria-hidden={"true"}>·</span> Installation de cuisine</p><h2><a href={"/realisations/pose-cuisine-ixina-anglet"}>Installation d’une cuisine Ixina</a></h2><a className={"textlink"} href={"/services/cuisines"}>Découvrir nos cuisines</a></div>
 <a href={"/realisations/pose-cuisine-ixina-anglet"} className={"textlink"}>Découvrir le projet</a></article>
 <article className={"portfolio-card"} id={"escalier-bayonne"} data-category={"agencement"}>
-<div className={"portfolio-photo"}><div className={"portfolio-placeholder"}><span>Photo à venir</span></div></div>
+<div className={"portfolio-photo"}><Image src="/projects/project-3-amenagement/Amenagement_7.webp" alt="Aménagement d’un escalier sur mesure à Bayonne" width={2000} height={3555} sizes="(max-width: 760px) 100vw, (max-width: 1000px) 50vw, 33vw" style={{height:"auto"}} /></div>
 <div className={"portfolio-caption"}><p className={"portfolio-meta"}>Bayonne <span aria-hidden={"true"}>·</span> Agencement intérieur</p><h2><a href={"/realisations/amenagement-escalier-sur-mesure-bayonne"}>Aménagement d’un escalier</a></h2><a className={"textlink"} href={"/services/amenagement-interieur"}>Découvrir nos agencements</a></div>
 <a href={"/realisations/amenagement-escalier-sur-mesure-bayonne"} className={"textlink"}>Découvrir le projet</a></article>
 <article className={"portfolio-card"} id={"parquet-biarritz"} data-category={"sols"}>
-<div className={"portfolio-photo"}><div className={"portfolio-placeholder"}><span>Photo à venir</span></div></div>
+<div className={"portfolio-photo"}><Image src="/projects/project-5-parquet-massif-biarritz/pose-parquet-massif-colle-biarritz-chambre.webp" alt="Parquet massif dans une chambre à Biarritz" width={932} height={1688} sizes="(max-width: 760px) 100vw, (max-width: 1000px) 50vw, 33vw" style={{height:"auto"}} /></div>
 <div className={"portfolio-caption"}><p className={"portfolio-meta"}>Biarritz <span aria-hidden={"true"}>·</span> Parquets et revêtements de sol</p><h2><a href={"/realisations/pose-parquet-massif-biarritz"}>Pose de parquet massif</a></h2><a className={"textlink"} href={"/services/pose-parquet"}>Découvrir nos sols</a></div>
 <a href={"/realisations/pose-parquet-massif-biarritz"} className={"textlink"}>Découvrir le projet</a></article>
 <article className={"portfolio-card"} id={"parquet-anglet"} data-category={"sols"}>
-<div className={"portfolio-photo"}><div className={"portfolio-placeholder"}><span>Photo à venir</span></div></div>
-<div className={"portfolio-caption"}><p className={"portfolio-meta"}>Anglet <span aria-hidden={"true"}>·</span> Parquets et revêtements de sol</p><h2><a href={"/realisations/pose-parquet-contrecolle-anglet"}>Pose de parquet</a></h2><a className={"textlink"} href={"/services/pose-parquet"}>Découvrir nos sols</a></div>
+<div className={"portfolio-photo"}><Image src="/projects/project-4-parquet-anglet/pose-parquet-contrecolle-anglet-salon.webp" alt="Parquet contrecollé posé dans un salon à Anglet" width={1448} height={1086} sizes="(max-width: 760px) 100vw, (max-width: 1000px) 50vw, 33vw" style={{height:"auto"}} /></div>
+<div className={"portfolio-caption"}><p className={"portfolio-meta"}>Anglet <span aria-hidden={"true"}>·</span> Parquets et revêtements de sol</p><h2><a href={"/realisations/pose-parquet-contrecolle-anglet"}>Pose de parquet contrecollé</a></h2><a className={"textlink"} href={"/services/pose-parquet"}>Découvrir nos sols</a></div>
 <a href={"/realisations/pose-parquet-contrecolle-anglet"} className={"textlink"}>Découvrir le projet</a></article>
 </div></section>
 

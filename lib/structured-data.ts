@@ -50,6 +50,7 @@ export const homeStructuredData = {
       sameAs: [
         "https://www.instagram.com/kaza.interieur/",
         "https://www.linkedin.com/company/kaza-int%C3%A9rieur/",
+        "https://maps.app.goo.gl/FyuyZwgGQ1B1UjQt8",
       ],
       contactPoint: {
         "@type": "ContactPoint",

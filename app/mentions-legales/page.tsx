@@ -55,15 +55,6 @@ function MentionsLegalesPage() {
 
         <section className={styles.section}>
           <h2>
-            TVA
-          </h2>
-          <p>
-            TVA non applicable, article 293 B du Code général des impôts.
-          </p>
-        </section>
-
-        <section className={styles.section}>
-          <h2>
             Hébergement
           </h2>
           <p>

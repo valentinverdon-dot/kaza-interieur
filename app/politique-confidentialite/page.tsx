@@ -25,9 +25,15 @@ function PolitiqueConfidentialitePage() {
             Responsable du traitement
           </h2>
           <p>
-            Valentin Verdon — Kaza
+            Valentin Verdon - Kaza Intérieur
             <br />
-            6 allée du Professeur Henri Gavel, 64600 Anglet
+            Entreprise individuelle
+            <br />
+            6 allée du Professeur Henri Gavel, 64600 Anglet, France
+            <br />
+            SIRET : 901 380 246 00032
+            <br />
+            Téléphone : 05 59 56 19 46
             <br />
             Email :{" "}
             <a

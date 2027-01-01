@@ -110,7 +110,7 @@ function MentionsLegalesPage() {
             Assurances
           </h2>
           <p>
-            Valentin Verdon dispose d&apos;une assurance responsabilité civile
+            Kaza Intérieur dispose d&apos;une assurance responsabilité civile
             professionnelle et d&apos;une garantie décennale pour l&apos;ensemble
             de ses interventions.
           </p>

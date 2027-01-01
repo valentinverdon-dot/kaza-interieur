@@ -25,9 +25,9 @@ function MentionsLegalesPage() {
             Éditeur du site
           </h2>
           <p>
-            Valentin Verdon — Kaza
+            Valentin Verdon - Kaza Intérieur
             <br />
-            Entreprise individuelle (auto-entrepreneur)
+            Entreprise individuelle
             <br />
             6 allée du Professeur Henri Gavel, 64600 Anglet, France
             <br />

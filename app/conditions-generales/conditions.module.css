@@ -1,4 +1,4 @@
-/* Conditions générales : typographie de lecture, limitée à cette page. */
+/* Pages légales : typographie de lecture partagée. */
 .document {
   width: min(100% - 40px, 760px);
   margin-inline: auto;
@@ -89,4 +89,29 @@
   .document h2 { margin-bottom: 20px; }
   .paragraphs { gap: 20px; }
   .document .download { width: 100%; }
+}
+
+/* Mentions légales et politique de confidentialité. */
+.legalText section p + p {
+  margin-top: 16px;
+}
+.legalText section a {
+  color: #262626;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+.legalText section a:hover {
+  color: #a94322;
+}
+.legalText section ul {
+  margin-top: 16px;
+  padding-left: 1.25rem;
+  list-style: disc;
+  color: #444;
+  line-height: 1.7;
+  font-size: 0.9375rem;
+}
+.legalText section li + li {
+  margin-top: 6px;
 }

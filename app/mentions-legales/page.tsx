@@ -86,23 +86,11 @@ function MentionsLegalesPage() {
             représentation ou diffusion, totale ou partielle, sans autorisation
             écrite préalable est interdite.
           </p>
-        </section>
-
-        <section className={styles.section} id="credits-photos">
-          <h2>
-            Crédits photographiques
-          </h2>
-          <p>
-            Les photographies d’illustration issues d’Unsplash présentent des ambiances
-            d’intérieur et ne constituent pas des réalisations de Kaza Intérieur.
-            Les chantiers de Kaza sont présentés dans la rubrique Réalisations.
+          <p id="credits-photos">
+            Certaines photographies utilisées sous licence sont des visuels
+            d’illustration. Les chantiers de Kaza Intérieur sont présentés
+            dans la rubrique Réalisations.
           </p>
-          <ul>
-            <li><a href="https://unsplash.com/photos/modern-living-room-with-beige-furniture-BRgyXJDJKBk" target="_blank" rel="noopener noreferrer">Alef Morais / Unsplash</a></li>
-            <li><a href="https://unsplash.com/photos/modern-kitchen-with-walnut-cabinets-6nKmXEreRqI" target="_blank" rel="noopener noreferrer">Antoine Pouligny / Unsplash</a></li>
-            <li><a href="https://unsplash.com/photos/spacious-living-room-and-kitchen-with-wooden-built-in-shelves-p_9w69xML7o" target="_blank" rel="noopener noreferrer">Clay Banks / Unsplash</a></li>
-            <li><a href="https://unsplash.com/photos/walk-in-closet-with-wooden-shelves-eS5kmDAIhbw" target="_blank" rel="noopener noreferrer">PAINTIT / Unsplash</a></li>
-          </ul>
         </section>
 
         <section className={styles.section}>

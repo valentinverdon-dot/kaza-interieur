@@ -1,4 +1,5 @@
 import RefonteShell from "@/components/RefonteShell";
+import styles from "../conditions-generales/conditions.module.css";
 import { createPageMetadata } from "@/lib/metadata";
 
 export const metadata = createPageMetadata({
@@ -12,16 +13,18 @@ export const metadata = createPageMetadata({
 function MentionsLegalesPage() {
   return (
     <div className="bg-white">
-      <article className="mx-auto max-w-[800px] px-4 py-[60px] sm:px-6">
-        <h1 className="mb-10 text-[40px] font-bold leading-tight text-[#1a2e4a]">
-          Mentions légales
-        </h1>
+      <article className={`${styles.document} ${styles.legalText}`}>
+        <header className={styles.intro}>
+          <h1>
+            Mentions légales
+          </h1>
+        </header>
 
-        <section>
-          <h2 className="mt-8 mb-3 text-2xl font-semibold text-[#1a2e4a]">
+        <section className={styles.section}>
+          <h2>
             Éditeur du site
           </h2>
-          <p className="text-base leading-[1.7] text-[#333]">
+          <p>
             Valentin Verdon — Kaza
             <br />
             Entreprise individuelle (auto-entrepreneur)
@@ -35,36 +38,35 @@ function MentionsLegalesPage() {
             Email :{" "}
             <a
               href="mailto:contact@kaza-interieur.fr"
-              className="text-[#1a2e4a] underline underline-offset-2 hover:text-[#e74c3c]"
             >
               contact@kaza-interieur.fr
             </a>
           </p>
         </section>
 
-        <section>
-          <h2 className="mt-8 mb-3 text-2xl font-semibold text-[#1a2e4a]">
+        <section className={styles.section}>
+          <h2>
             Directeur de la publication
           </h2>
-          <p className="text-base leading-[1.7] text-[#333]">
+          <p>
             Valentin Verdon
           </p>
         </section>
 
-        <section>
-          <h2 className="mt-8 mb-3 text-2xl font-semibold text-[#1a2e4a]">
+        <section className={styles.section}>
+          <h2>
             TVA
           </h2>
-          <p className="text-base leading-[1.7] text-[#333]">
+          <p>
             TVA non applicable, article 293 B du Code général des impôts.
           </p>
         </section>
 
-        <section>
-          <h2 className="mt-8 mb-3 text-2xl font-semibold text-[#1a2e4a]">
+        <section className={styles.section}>
+          <h2>
             Hébergement
           </h2>
-          <p className="text-base leading-[1.7] text-[#333]">
+          <p>
             Le site est hébergé par :
             <br />
             Vercel Inc.
@@ -76,18 +78,17 @@ function MentionsLegalesPage() {
               href="https://vercel.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[#1a2e4a] underline underline-offset-2 hover:text-[#e74c3c]"
             >
               vercel.com
             </a>
           </p>
         </section>
 
-        <section>
-          <h2 className="mt-8 mb-3 text-2xl font-semibold text-[#1a2e4a]">
+        <section className={styles.section}>
+          <h2>
             Propriété intellectuelle
           </h2>
-          <p className="text-base leading-[1.7] text-[#333]">
+          <p>
             L&apos;ensemble des contenus présents sur ce site (textes,
             photographies, logo, éléments graphiques) est la propriété exclusive
             de Valentin Verdon, sauf mention contraire. Toute reproduction,
@@ -96,39 +97,39 @@ function MentionsLegalesPage() {
           </p>
         </section>
 
-        <section id="credits-photos">
-          <h2 className="mt-8 mb-3 text-2xl font-semibold text-[#1a2e4a]">
+        <section className={styles.section} id="credits-photos">
+          <h2>
             Crédits photographiques
           </h2>
-          <p className="text-base leading-[1.7] text-[#333]">
+          <p>
             Les photographies d’illustration issues d’Unsplash présentent des ambiances
             d’intérieur et ne constituent pas des réalisations de Kaza Intérieur.
             Les chantiers de Kaza sont présentés dans la rubrique Réalisations.
           </p>
-          <ul className="list-disc pl-5 text-base leading-[1.7] text-[#333]">
-            <li><a href="https://unsplash.com/photos/modern-living-room-with-beige-furniture-BRgyXJDJKBk" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">Alef Morais / Unsplash</a></li>
-            <li><a href="https://unsplash.com/photos/modern-kitchen-with-walnut-cabinets-6nKmXEreRqI" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">Antoine Pouligny / Unsplash</a></li>
-            <li><a href="https://unsplash.com/photos/spacious-living-room-and-kitchen-with-wooden-built-in-shelves-p_9w69xML7o" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">Clay Banks / Unsplash</a></li>
-            <li><a href="https://unsplash.com/photos/walk-in-closet-with-wooden-shelves-eS5kmDAIhbw" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">PAINTIT / Unsplash</a></li>
+          <ul>
+            <li><a href="https://unsplash.com/photos/modern-living-room-with-beige-furniture-BRgyXJDJKBk" target="_blank" rel="noopener noreferrer">Alef Morais / Unsplash</a></li>
+            <li><a href="https://unsplash.com/photos/modern-kitchen-with-walnut-cabinets-6nKmXEreRqI" target="_blank" rel="noopener noreferrer">Antoine Pouligny / Unsplash</a></li>
+            <li><a href="https://unsplash.com/photos/spacious-living-room-and-kitchen-with-wooden-built-in-shelves-p_9w69xML7o" target="_blank" rel="noopener noreferrer">Clay Banks / Unsplash</a></li>
+            <li><a href="https://unsplash.com/photos/walk-in-closet-with-wooden-shelves-eS5kmDAIhbw" target="_blank" rel="noopener noreferrer">PAINTIT / Unsplash</a></li>
           </ul>
         </section>
 
-        <section>
-          <h2 className="mt-8 mb-3 text-2xl font-semibold text-[#1a2e4a]">
+        <section className={styles.section}>
+          <h2>
             Assurances
           </h2>
-          <p className="text-base leading-[1.7] text-[#333]">
+          <p>
             Valentin Verdon dispose d&apos;une assurance responsabilité civile
             professionnelle et d&apos;une garantie décennale pour l&apos;ensemble
             de ses interventions.
           </p>
         </section>
 
-        <section>
-          <h2 className="mt-8 mb-3 text-2xl font-semibold text-[#1a2e4a]">
+        <section className={styles.section}>
+          <h2>
             Médiation de la consommation
           </h2>
-          <p className="text-base leading-[1.7] text-[#333]">
+          <p>
             Conformément à l&apos;article L.612-1 du Code de la consommation,
             tout consommateur a le droit de recourir gratuitement à un médiateur
             de la consommation en vue de la résolution amiable d&apos;un litige.
@@ -140,7 +141,6 @@ function MentionsLegalesPage() {
               href="https://www.cm2c.net"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[#1a2e4a] underline underline-offset-2 hover:text-[#e74c3c]"
             >
               cm2c.net
             </a>
@@ -148,15 +148,14 @@ function MentionsLegalesPage() {
           </p>
         </section>
 
-        <section>
-          <h2 className="mt-8 mb-3 text-2xl font-semibold text-[#1a2e4a]">
+        <section className={styles.section}>
+          <h2>
             Contact
           </h2>
-          <p className="text-base leading-[1.7] text-[#333]">
+          <p>
             Pour toute question relative au site :{" "}
             <a
               href="mailto:contact@kaza-interieur.fr"
-              className="text-[#1a2e4a] underline underline-offset-2 hover:text-[#e74c3c]"
             >
               contact@kaza-interieur.fr
             </a>

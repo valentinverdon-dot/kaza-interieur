@@ -1,4 +1,5 @@
 import RefonteShell from "@/components/RefonteShell";
+import styles from "./conditions.module.css";
 import { createPageMetadata } from "@/lib/metadata";
 
 export const metadata = createPageMetadata({
@@ -313,39 +314,39 @@ const articles: Article[] = [
 function ConditionsGeneralesPage() {
   return (
     <div className="bg-white">
-      <article className="mx-auto max-w-[880px] px-4 py-[60px] sm:px-6 lg:py-[80px]">
-        <header className="border-b border-[#e8e2d8] pb-10">
-          <p className="mb-3 text-sm font-semibold tracking-[0.12em] text-[#e74c3c] uppercase">
+      <article className={styles.document}>
+        <header className={styles.intro}>
+          <p className={styles.kicker}>
             Document contractuel
           </p>
-          <h1 className="text-[36px] font-bold leading-tight text-[#1a2e4a] sm:text-[44px]">
+          <h1>
             Conditions générales de travaux
           </h1>
-          <p className="mt-4 text-base leading-relaxed text-[#666]">
+          <p className={styles.version}>
             Applicables aux devis Kaza Intérieur — version du 31 août 2026.
           </p>
           <a
             href="/documents/conditions-generales-kaza-interieur.pdf"
             download
-            className="mt-7 inline-flex items-center bg-[#1a2e4a] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#e74c3c]"
+            className={styles.download}
           >
             Télécharger les CGV au format PDF
           </a>
         </header>
 
-        <div className="mt-4">
+        <div>
           {articles.map((article) => (
-            <section key={article.title} className="border-b border-[#ece8e1] py-8 last:border-0">
-              <h2 className="mb-5 text-2xl font-semibold leading-tight text-[#1a2e4a]">
+            <section key={article.title} className={styles.section}>
+              <h2>
                 {article.title}
               </h2>
-              <div className="space-y-5">
+              <div className={styles.paragraphs}>
                 {article.paragraphs?.map((paragraph) => (
                   <div key={paragraph.label}>
-                    <h3 className="mb-1 text-base font-semibold text-[#202733]">
+                    <h3>
                       {paragraph.label}
                     </h3>
-                    <p className="text-base leading-[1.75] text-[#444]">
+                    <p>
                       {paragraph.text}
                     </p>
                   </div>
@@ -355,11 +356,11 @@ function ConditionsGeneralesPage() {
           ))}
         </div>
 
-        <section className="mt-6 bg-[#f7f6f2] p-6 sm:p-8">
-          <h2 className="text-xl font-semibold text-[#1a2e4a]">
+        <section className={styles.withdrawal}>
+          <h2>
             Formulaire type de rétractation
           </h2>
-          <p className="mt-4 text-base leading-[1.75] text-[#555]">
+          <p>
             À l’attention de Kaza Intérieur - Valentin Verdon EI, 6 allée du
             Professeur Henri Gavel, 64600 Anglet, contact@kaza-interieur.fr :
             Je/Nous (*) vous notifie/notifions (*) par la présente ma/notre (*)
